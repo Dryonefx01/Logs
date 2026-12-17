@@ -1,0 +1,79 @@
+[QSV @ 0000001a8f827200] Use Intel(R) Media SDK to create MFX session, API version is 1.35, the required implementation version is 1.3
+[QSV @ 0000001a8f827200] Initialize MFX session: implementation version is 1.11
+[out#0/null @ 0000001a8f829a00] Adding streams from explicit maps...
+[out#0/null @ 0000001a8f829a00] Creating output stream from an explicitly mapped complex filtergraph 0, output [v]
+[vost#0:0/h264_qsv @ 0000001a8f82b040] Created video stream from complex filtergraph 0:[format:default]
+Stream mapping:
+  format:default -> Stream #0:0 (h264_qsv)
+[vost#0:0/h264_qsv @ 0000001a8f82b040] Starting thread...
+[fc#0 @ 0000001a8f82a700] Starting thread...
+Press [q] to stop, [?] for help
+[Parsed_ddagrab_0 @ 0000001a8f6cbac0] Using provided hw_device_ctx
+[Parsed_ddagrab_0 @ 0000001a8f6cbac0] Opened dxgi output 0 with dimensions 1366x768
+[Parsed_ddagrab_0 @ 0000001a8f6cbac0] Updated pointer shape texture
+[Parsed_ddagrab_0 @ 0000001a8f6cbac0] Probed 8 bit RGB frame format
+[Parsed_scale_d3d11_1 @ 0000001a8f6cc1c0] D3D11 scale config: 1366x768 -> 1366x768
+[QSV @ 0000001a8f6d0dc0] Use Intel(R) Media SDK to create MFX session, API version is 1.35, the required implementation version is 1.3
+[QSV @ 0000001a8f6d0dc0] Initialize MFX session: implementation version is 1.11
+[Parsed_scale_d3d11_1 @ 0000001a8f6cc1c0] Configuring D3D11 video processor: 1366x768 -> 1366x768
+[Parsed_scale_d3d11_1 @ 0000001a8f6cc1c0] D3D11 processor capabilities: DeviceCaps=0x0000001C, nominal_range=supported
+[Parsed_scale_d3d11_1 @ 0000001a8f6cc1c0] D3D11 video processor successfully configured
+[Parsed_scale_d3d11_1 @ 0000001a8f6cc1c0] D3D11 output color: matrix=BT.709, range=full
+[vost#0:0/h264_qsv @ 0000001a8f82b040] [enc:h264_qsv @ 0000001a8f6c9640] Using input frames context (format qsv) with h264_qsv encoder.
+[h264_qsv @ 0000001a8f6c9700] Encoder: input is video memory surface
+[h264_qsv @ 0000001a8f6c9700] Use Intel(R) Media SDK to create MFX session, the required implementation version is 1.11
+[h264_qsv @ 0000001a8f6c9700] Using the constant quantization parameter (CQP) by default. Please use the global_quality option and other options for a quality-based mode or the b option and other options for a bitrate-based mode if the default is not the desired choice.
+[h264_qsv @ 0000001a8f6c9700] Using the constant quantization parameter (CQP) ratecontrol method
+[h264_qsv @ 0000001a8f6c9700] profile: avc main; level: 42
+[h264_qsv @ 0000001a8f6c9700] GopPicSize: 120; GopRefDist: 1; GopOptFlag: closed; IdrInterval: 0
+[h264_qsv @ 0000001a8f6c9700] TargetUsage: 7; RateControlMethod: CQP
+[h264_qsv @ 0000001a8f6c9700] QPI: 20; QPP: 26; QPB: 33
+[h264_qsv @ 0000001a8f6c9700] NumSlice: 1; NumRefFrame: 1
+[h264_qsv @ 0000001a8f6c9700] RateDistortionOpt: OFF
+[h264_qsv @ 0000001a8f6c9700] RecoveryPointSEI: unknown
+[h264_qsv @ 0000001a8f6c9700] VDENC: unknown
+[h264_qsv @ 0000001a8f6c9700] Entropy coding: CABAC; MaxDecFrameBuffering: 1
+[h264_qsv @ 0000001a8f6c9700] NalHrdConformance: OFF; SingleSeiNalUnit: ON; VuiVclHrdParameters: OFF VuiNalHrdParameters: OFF
+[h264_qsv @ 0000001a8f6c9700] FrameRateExtD: 1; FrameRateExtN: 60 
+[h264_qsv @ 0000001a8f6c9700] IntRefType: 0; IntRefCycleSize: 0; IntRefQPDelta: 0
+[h264_qsv @ 0000001a8f6c9700] MaxFrameSize: 396288; MaxSliceSize: 0
+[h264_qsv @ 0000001a8f6c9700] BitrateLimit: ON; MBBRC: OFF; ExtBRC: unknown
+[h264_qsv @ 0000001a8f6c9700] Trellis: auto
+[h264_qsv @ 0000001a8f6c9700] RepeatPPS: OFF; NumMbPerSlice: 0; LookAheadDS: unknown
+[h264_qsv @ 0000001a8f6c9700] AdaptiveI: unknown; AdaptiveB: unknown; BRefType:off
+[h264_qsv @ 0000001a8f6c9700] MinQPI: 0; MaxQPI: 0; MinQPP: 0; MaxQPP: 0; MinQPB: 0; MaxQPB: 0
+[h264_qsv @ 0000001a8f6c9700] DisableDeblockingIdc: 0 
+[h264_qsv @ 0000001a8f6c9700] SkipFrame: no_skip
+[h264_qsv @ 0000001a8f6c9700] PRefType: default
+[h264_qsv @ 0000001a8f6c9700] TransformSkip: unknown 
+[h264_qsv @ 0000001a8f6c9700] IntRefCycleDist: 0
+[h264_qsv @ 0000001a8f6c9700] LowDelayBRC: unknown
+[h264_qsv @ 0000001a8f6c9700] MaxFrameSizeI: 0; MaxFrameSizeP: 0
+[h264_qsv @ 0000001a8f6c9700] ScenarioInfo: 0
+Output #0, null, to 'NUL':
+  Metadata:
+    encoder         : Lavf63.16.100
+  Stream #0:0: Video: h264, 1 reference frame, nv12(pc, bt709/bt709/iec61966-2-1, progressive), 1366x768 [SAR 1:1 DAR 683:384], q=2-31, 60 fps, 1000k tbn
+    Metadata:
+      encoder         : Lavc63.24.100 h264_qsv
+    Side data:
+      CPB properties: bitrate max/min/avg: 0/0/0 buffer size: 0 vbv_delay: N/A
+[out#0/null @ 0000001a8f829a00] Starting thread...
+frame=   16 fps=0.0 q=26.0 size=N/A time=00:00:00.38 bitrate=N/A speed=0.76x elapsed=0:00:00.50    [Parsed_ddagrab_0 @ 0000001a8f6cbac0] Updated pointer shape texture
+    Last message repeated 1 times
+frame=   42 fps= 42 q=26.0 size=N/A time=00:00:00.86 bitrate=N/A speed=0.868x elapsed=0:00:01.00    frame=   67 fps= 45 q=26.0 size=N/A time=00:00:01.38 bitrate=N/A speed=0.922x elapsed=0:00:01.50    frame=   94 fps= 47 q=26.0 size=N/A time=00:00:01.87 bitrate=N/A speed=0.935x elapsed=0:00:02.00    frame=  122 fps= 49 q=26.0 size=N/A time=00:00:02.36 bitrate=N/A speed=0.947x elapsed=0:00:02.50    frame=  151 fps= 50 q=26.0 size=N/A time=00:00:02.86 bitrate=N/A speed=0.955x elapsed=0:00:03.00    frame=  180 fps= 51 q=26.0 size=N/A time=00:00:03.36 bitrate=N/A speed=0.961x elapsed=0:00:03.50    frame=  209 fps= 52 q=26.0 size=N/A time=00:00:03.88 bitrate=N/A speed=0.97x elapsed=0:00:04.00    frame=  239 fps= 53 q=26.0 size=N/A time=00:00:04.38 bitrate=N/A speed=0.973x elapsed=0:00:04.50    frame=  266 fps= 53 q=26.0 size=N/A time=00:00:04.86 bitrate=N/A speed=0.972x elapsed=0:00:05.00    frame=  292 fps= 53 q=26.0 size=N/A time=00:00:05.36 bitrate=N/A speed=0.974x elapsed=0:00:05.50    frame=  319 fps= 53 q=26.0 size=N/A time=00:00:05.86 bitrate=N/A speed=0.976x elapsed=0:00:06.01    frame=  344 fps= 53 q=26.0 size=N/A time=00:00:06.36 bitrate=N/A speed=0.978x elapsed=0:00:06.51    frame=  371 fps= 53 q=26.0 size=N/A time=00:00:06.87 bitrate=N/A speed=0.98x elapsed=0:00:07.01    frame=  399 fps= 53 q=26.0 size=N/A time=00:00:07.38 bitrate=N/A speed=0.983x elapsed=0:00:07.51    frame=  428 fps= 53 q=26.0 size=N/A time=00:00:07.91 bitrate=N/A speed=0.988x elapsed=0:00:08.01    frame=  454 fps= 53 q=26.0 size=N/A time=00:00:08.38 bitrate=N/A speed=0.985x elapsed=0:00:08.51    frame=  484 fps= 54 q=26.0 size=N/A time=00:00:08.88 bitrate=N/A speed=0.986x elapsed=0:00:09.01    frame=  511 fps= 54 q=26.0 size=N/A time=00:00:09.36 bitrate=N/A speed=0.985x elapsed=0:00:09.51    frame=  540 fps= 54 q=26.0 size=N/A time=00:00:09.88 bitrate=N/A speed=0.987x elapsed=0:00:10.01    frame=  567 fps= 54 q=26.0 size=N/A time=00:00:10.40 bitrate=N/A speed=0.989x elapsed=0:00:10.51    frame=  593 fps= 54 q=26.0 size=N/A time=00:00:10.86 bitrate=N/A speed=0.987x elapsed=0:00:11.01    frame=  620 fps= 54 q=26.0 size=N/A time=00:00:11.38 bitrate=N/A speed=0.988x elapsed=0:00:11.51    frame=  647 fps= 54 q=26.0 size=N/A time=00:00:11.88 bitrate=N/A speed=0.989x elapsed=0:00:12.01    frame=  674 fps= 54 q=26.0 size=N/A time=00:00:12.38 bitrate=N/A speed=0.989x elapsed=0:00:12.51    frame=  701 fps= 54 q=26.0 size=N/A time=00:00:12.88 bitrate=N/A speed=0.99x elapsed=0:00:13.02    frame=  730 fps= 54 q=26.0 size=N/A time=00:00:13.38 bitrate=N/A speed=0.99x elapsed=0:00:13.52    frame=  756 fps= 54 q=26.0 size=N/A time=00:00:13.88 bitrate=N/A speed=0.99x elapsed=0:00:14.02    frame=  785 fps= 54 q=26.0 size=N/A time=00:00:14.40 bitrate=N/A speed=0.992x elapsed=0:00:14.52    frame=  813 fps= 54 q=26.0 size=N/A time=00:00:14.90 bitrate=N/A speed=0.992x elapsed=0:00:15.02    [fc#0 @ 0000001a8f82a700] Filtergraph returned EOF, finishing
+[fc#0 @ 0000001a8f82a700] All consumers returned EOF
+[fc#0 @ 0000001a8f82a700] Terminating thread with success
+[vost#0:0/h264_qsv @ 0000001a8f82b040] [enc:h264_qsv @ 0000001a8f6c9640] Encoder thread received EOF
+[vost#0:0/h264_qsv @ 0000001a8f82b040] Terminating thread with success
+[out#0/null @ 0000001a8f829a00] All streams finished
+[out#0/null @ 0000001a8f829a00] Terminating thread with success
+[out#0/null @ 0000001a8f829a00] Output file #0 (NUL):
+[out#0/null @ 0000001a8f829a00]   Output stream #0:0 (video): 818 frames encoded; 818 packets muxed (11720247 bytes); 
+[out#0/null @ 0000001a8f829a00]   Total: 818 packets (11720247 bytes) muxed
+[out#0/null @ 0000001a8f829a00] video:11446KiB audio:0KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
+frame=  818 fps= 54 q=26.0 Lsize=N/A time=00:00:14.98 bitrate=N/A speed=0.993x elapsed=0:00:15.08    
+bench: utime=0.891s stime=1.016s rtime=15.089s
+bench: maxrss=35992KiB
+
+Exiting with exit code 0
