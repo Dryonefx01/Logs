@@ -1,0 +1,55 @@
+============================================================
+ BATERIA CQP QSV - 4 PRUEBAS EN UNA SOLA EJECUCION
+============================================================
+
+1. QP26 - control inicial
+2. QP24 - candidato
+3. QP22 - candidato
+4. QP26 - control final para detectar deriva
+
+Codificacion total aproximada: 60 segundos.
+Resultados: C:\bin\QSV_CQP_SWEEP_02
+
+Antes de empezar:
+- Apaga el servidor de transferencia de archivos.
+- Deja funcionando el ventilador y cierra tareas innecesarias.
+- Reproduce DXGI_reference_60fps.mp4 en bucle y a pantalla completa.
+- Presiona una tecla y vuelve al reproductor durante los 8 segundos.
+- No intervengas hasta que la bateria termine o se detenga.
+- Reactiva el servidor solo despues de finalizar.
+
+Cada prueba crea su MP4, registro y codigo de salida.
+Un candidato QP explicitamente rechazado se omite; errores de la ruta detienen todo.
+
+Presione una tecla para continuar . . .
+
+Esperando 8 segundos para volver al reproductor...
+
+============================================================
+EJECUTANDO: control_pre_qp26 - CQP QP 26
+============================================================
+Duracion: 15 segundos. No cambies de ventana.
+
+ERROR: control_pre_qp26 no completo un diagnostico valido.
+
+============================================================
+DIAGNOSTICO DETENIDO ANTES DE COMPLETARSE
+============================================================
+Se conservaron todos los archivos generados hasta este punto.
+Resumen: C:\bin\QSV_CQP_SWEEP_02\SUMMARY.txt
+
+QSV H.264 CQP - RESUMEN DE BATERIA
+Duracion por prueba: 15 segundos
+Secuencia: control QP26 inicial, QP24, QP22, control QP26 final
+Ruta: DDAgrab D3D11 - scale_d3d11 BT.709 Full - hwmap directo - H.264 QSV
+async_depth=1; preset=veryfast; GOP=120; B-frames=0; fps_mode=passthrough
+Criterios: referencia minimo 56 FPS; retencion inicial minimo 85%; candidatos minimo 88% y dentro de 2.5 FPS del control
+
+control_pre_qp26: STOP - exit=0 or incomplete/invalid encoder/DXGI diagnostics. Inspect C:\bin\QSV_CQP_SWEEP_02\control_pre_qp26.log
+
+BATTERY STOPPED EARLY. Remaining profiles were not run.
+
+Reactiva el servidor solo despues de terminar FFmpeg y revisar el registro.
+Presione una tecla para continuar . . .
+
+C:\bin>

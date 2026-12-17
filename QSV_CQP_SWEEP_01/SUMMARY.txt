@@ -1,0 +1,6 @@
+QSV H.264 CQP - RESUMEN DE BATERIA
+Duracion por prueba: 15 segundos
+Secuencia: control QP26 inicial, QP24, QP22, control QP26 final
+Ruta: DDAgrab D3D11 - scale_d3d11 BT.709 Full - hwmap directo - H.264 QSV
+async_depth=1; preset=veryfast; GOP=120; B-frames=0; fps_mode=passthrough
+

@@ -1,0 +1,10 @@
+QSV H.264 CQP - RESUMEN DE BATERIA
+Duracion por prueba: 15 segundos
+Secuencia: control QP26 inicial, QP24, QP22, control QP26 final
+Ruta: DDAgrab D3D11 - scale_d3d11 BT.709 Full - hwmap directo - H.264 QSV
+async_depth=1; preset=veryfast; GOP=120; B-frames=0; fps_mode=passthrough
+Criterios: referencia minimo 56 FPS; retencion inicial minimo 85%; candidatos minimo 88% y dentro de 2.5 FPS del control
+
+control_pre_qp26: STOP - exit=0 or incomplete/invalid encoder/DXGI diagnostics. Inspect C:\bin\QSV_CQP_SWEEP_02\control_pre_qp26.log
+
+BATTERY STOPPED EARLY. Remaining profiles were not run.
