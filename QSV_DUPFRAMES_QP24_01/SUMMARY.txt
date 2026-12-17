@@ -1,0 +1,46 @@
+QSV CQP24 - COMPARACION DDA dup_frames
+Secuencia: dup_frames=0 inicial, dup_frames=1, dup_frames=0 final.
+Duracion por captura: 15 segundos.
+Opciones fijas: QP24; async_depth=1; preset=veryfast; GOP=120; B-frames=0; BT.709 Full.
+Fuente: ddagrab captura el escritorio del netbook; referencia visible por Moonlight, no se abre desde FFmpeg.
+
+===== control_A_dup0 - dup_frames=0 =====
+[h264_qsv @ 00000001003adec0] TargetUsage: 7; RateControlMethod: CQP
+[h264_qsv @ 00000001003adec0] QPI: 19; QPP: 24; QPB: 31
+[h264_qsv @ 00000001003adec0] MinQPI: 0; MaxQPI: 0; MinQPP: 0; MaxQPP: 0; MinQPB: 0; MaxQPB: 0
+[Parsed_ddagrab_0 @ 0000000101ccd500] DXGI_DIAG_V2 SUMMARY: duration=15.047s acquire_calls=1192 success=814 timeouts=378 errors=0 acquire_avg=4.568ms acquire_max=9.610ms
+[Parsed_ddagrab_0 @ 0000000101ccd500] DXGI_DIAG_V2 IMAGE: image_returns=814 return_rate=54.10/s accumulated_frames=849 estimated_present_rate=56.42/s accumulated_extra=35 multi_accum_events=32 accumulated_max=5
+[out#0/mp4 @ 0000000101c86200]   Output stream #0:0 (video): 814 frames encoded; 814 packets muxed (52619863 bytes); 
+frame=  814 fps= 53 q=24.0 Lsize=   51398KiB time=00:00:14.99 bitrate=28082.1kbits/s speed=0.984x elapsed=0:00:15.23    
+bench: utime=1.391s stime=1.125s rtime=15.240s
+bench: maxrss=36380KiB
+File size in bytes: 52631873
+Exit code: 0
+
+===== candidate_B_dup1 - dup_frames=1 =====
+[h264_qsv @ 0000006d9b418d00] TargetUsage: 7; RateControlMethod: CQP
+[h264_qsv @ 0000006d9b418d00] QPI: 19; QPP: 24; QPB: 31
+[h264_qsv @ 0000006d9b418d00] MinQPI: 0; MaxQPI: 0; MinQPP: 0; MaxQPP: 0; MinQPB: 0; MaxQPB: 0
+[Parsed_ddagrab_0 @ 0000006d9b45e180] DXGI_DIAG_V2 SUMMARY: duration=15.039s acquire_calls=893 success=768 timeouts=125 errors=0 acquire_avg=4.944ms acquire_max=10.511ms
+[Parsed_ddagrab_0 @ 0000006d9b45e180] DXGI_DIAG_V2 IMAGE: image_returns=768 return_rate=51.07/s accumulated_frames=839 estimated_present_rate=55.79/s accumulated_extra=71 multi_accum_events=67 accumulated_max=6
+[out#0/mp4 @ 0000006d9b416100]   Output stream #0:0 (video): 893 frames encoded; 893 packets muxed (38871295 bytes); 
+frame=  893 fps= 59 q=24.0 Lsize=   37973KiB time=00:00:14.99 bitrate=20752.1kbits/s speed=0.987x elapsed=0:00:15.18    
+bench: utime=1.344s stime=1.234s rtime=15.185s
+bench: maxrss=36376KiB
+File size in bytes: 38884360
+Exit code: 0
+
+===== control_C_dup0 - dup_frames=0 =====
+[h264_qsv @ 0000009605c7dd40] TargetUsage: 7; RateControlMethod: CQP
+[h264_qsv @ 0000009605c7dd40] QPI: 19; QPP: 24; QPB: 31
+[h264_qsv @ 0000009605c7dd40] MinQPI: 0; MaxQPI: 0; MinQPP: 0; MaxQPP: 0; MinQPB: 0; MaxQPB: 0
+[Parsed_ddagrab_0 @ 000000960726c400] DXGI_DIAG_V2 SUMMARY: duration=15.037s acquire_calls=1416 success=789 timeouts=627 errors=0 acquire_avg=5.633ms acquire_max=9.424ms
+[Parsed_ddagrab_0 @ 000000960726c400] DXGI_DIAG_V2 IMAGE: image_returns=789 return_rate=52.47/s accumulated_frames=798 estimated_present_rate=53.07/s accumulated_extra=9 multi_accum_events=6 accumulated_max=5
+[out#0/mp4 @ 0000009607226cc0]   Output stream #0:0 (video): 789 frames encoded; 789 packets muxed (33077188 bytes); 
+frame=  789 fps= 52 q=24.0 Lsize=   32313KiB time=00:00:14.99 bitrate=17658.4kbits/s speed=0.988x elapsed=0:00:15.17    
+bench: utime=1.266s stime=0.859s rtime=15.180s
+bench: maxrss=36376KiB
+File size in bytes: 33088757
+Exit code: 0
+
+BATERIA COMPLETADA.
