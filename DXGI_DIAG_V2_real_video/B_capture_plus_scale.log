@@ -1,0 +1,60 @@
+[out#0/null @ 000000634e777240] Adding streams from explicit maps...
+[out#0/null @ 000000634e777240] Creating output stream from an explicitly mapped complex filtergraph 0, output [v]
+[vost#0:0/wrapped_avframe @ 000000634e8e9dc0] Created video stream from complex filtergraph 0:[scale_d3d11:default]
+Stream mapping:
+  scale_d3d11:default -> Stream #0:0 (wrapped_avframe)
+[vost#0:0/wrapped_avframe @ 000000634e8e9dc0] Starting thread...
+[fc#0 @ 000000634e8e8700] Starting thread...
+Press [q] to stop, [?] for help
+[Parsed_ddagrab_0 @ 000000634e7792c0] Using provided hw_device_ctx
+[Parsed_ddagrab_0 @ 000000634e7792c0] Opened dxgi output 0 with dimensions 1366x768
+[Parsed_ddagrab_0 @ 000000634e7792c0] Updated pointer shape texture
+[Parsed_ddagrab_0 @ 000000634e7792c0] Probed 8 bit RGB frame format
+[Parsed_ddagrab_0 @ 000000634e7792c0] DXGI_DIAG_V2: enabled; QPC frequency=1546232 ticks/s.
+[Parsed_scale_d3d11_1 @ 000000634e7793c0] D3D11 scale config: 1366x768 -> 1366x768
+[Parsed_scale_d3d11_1 @ 000000634e7793c0] Configuring D3D11 video processor: 1366x768 -> 1366x768
+[Parsed_scale_d3d11_1 @ 000000634e7793c0] D3D11 processor capabilities: DeviceCaps=0x0000001C, nominal_range=supported
+[Parsed_scale_d3d11_1 @ 000000634e7793c0] D3D11 video processor successfully configured
+[Parsed_scale_d3d11_1 @ 000000634e7793c0] D3D11 output color: matrix=BT.709, range=full
+Output #0, null, to 'NUL':
+  Metadata:
+    encoder         : Lavf63.16.100
+  Stream #0:0: Video: wrapped_avframe, 1 reference frame, d3d11(pc, bt709/bt709/iec61966-2-1, progressive), 1366x768 [SAR 1:1 DAR 683:384], q=2-31, 200 kb/s, 60 fps, 1000k tbn
+    Metadata:
+      encoder         : Lavc63.24.100 wrapped_avframe
+[out#0/null @ 000000634e777240] Starting thread...
+frame=   28 fps=0.0 q=-0.0 size=N/A time=00:00:00.47 bitrate=N/A speed=0.954x elapsed=0:00:00.50    frame=   58 fps= 58 q=-0.0 size=N/A time=00:00:00.97 bitrate=N/A speed=0.977x elapsed=0:00:01.00    [Parsed_ddagrab_0 @ 000000634e7792c0] DXGI_DIAG_V2 SECOND: span=1.013s acquire_ok=59 timeouts=55 errors=0 image_returns=59 return_fps=58.27 accumulated=61 estimated_present_fps=60.25 pointer_updates=0 pointer_only=0 buffer_reuse=0 gap_avg=16.664ms gap_max=17.812ms
+frame=  118 fps= 59 q=-0.0 size=N/A time=00:00:01.97 bitrate=N/A speed=0.988x elapsed=0:00:02.00    [Parsed_ddagrab_0 @ 000000634e7792c0] DXGI_DIAG_V2 SECOND: span=1.000s acquire_ok=60 timeouts=60 errors=0 image_returns=60 return_fps=60.00 accumulated=60 estimated_present_fps=60.00 pointer_updates=0 pointer_only=0 buffer_reuse=0 gap_avg=16.666ms gap_max=17.630ms
+frame=  148 fps= 59 q=-0.0 size=N/A time=00:00:02.47 bitrate=N/A speed=0.99x elapsed=0:00:02.50    [Parsed_ddagrab_0 @ 000000634e7792c0] DXGI_DIAG_V2 SECOND: span=1.002s acquire_ok=61 timeouts=60 errors=0 image_returns=61 return_fps=60.88 accumulated=61 estimated_present_fps=60.88 pointer_updates=0 pointer_only=0 buffer_reuse=0 gap_avg=16.670ms gap_max=17.853ms
+frame=  208 fps= 59 q=-0.0 size=N/A time=00:00:03.47 bitrate=N/A speed=0.993x elapsed=0:00:03.50    frame=  237 fps= 59 q=-0.0 size=N/A time=00:00:03.97 bitrate=N/A speed=0.994x elapsed=0:00:04.00    [Parsed_ddagrab_0 @ 000000634e7792c0] DXGI_DIAG_V2 SECOND: span=1.008s acquire_ok=59 timeouts=66 errors=0 image_returns=59 return_fps=58.55 accumulated=59 estimated_present_fps=58.55 pointer_updates=0 pointer_only=0 buffer_reuse=0 gap_avg=16.940ms gap_max=33.543ms
+frame=  267 fps= 59 q=-0.0 size=N/A time=00:00:04.47 bitrate=N/A speed=0.994x elapsed=0:00:04.50    frame=  297 fps= 59 q=-0.0 size=N/A time=00:00:04.97 bitrate=N/A speed=0.995x elapsed=0:00:05.00    [Parsed_ddagrab_0 @ 000000634e7792c0] DXGI_DIAG_V2 SECOND: span=1.001s acquire_ok=60 timeouts=81 errors=0 image_returns=60 return_fps=59.94 accumulated=60 estimated_present_fps=59.94 pointer_updates=0 pointer_only=0 buffer_reuse=0 gap_avg=16.666ms gap_max=17.201ms
+frame=  327 fps= 59 q=-0.0 size=N/A time=00:00:05.47 bitrate=N/A speed=0.995x elapsed=0:00:05.50    [Parsed_ddagrab_0 @ 000000634e7792c0] DXGI_DIAG_V2 SECOND: span=1.008s acquire_ok=60 timeouts=79 errors=0 image_returns=60 return_fps=59.55 accumulated=60 estimated_present_fps=59.55 pointer_updates=0 pointer_only=0 buffer_reuse=0 gap_avg=16.943ms gap_max=33.575ms
+frame=  386 fps= 59 q=-0.0 size=N/A time=00:00:06.47 bitrate=N/A speed=0.996x elapsed=0:00:06.50    [Parsed_ddagrab_0 @ 000000634e7792c0] DXGI_DIAG_V2 SECOND: span=1.000s acquire_ok=60 timeouts=72 errors=0 image_returns=60 return_fps=59.99 accumulated=60 estimated_present_fps=59.99 pointer_updates=0 pointer_only=0 buffer_reuse=0 gap_avg=16.673ms gap_max=17.595ms
+frame=  446 fps= 59 q=-0.0 size=N/A time=00:00:07.47 bitrate=N/A speed=0.996x elapsed=0:00:07.50    frame=  476 fps= 59 q=-0.0 size=N/A time=00:00:07.97 bitrate=N/A speed=0.997x elapsed=0:00:08.00    [Parsed_ddagrab_0 @ 000000634e7792c0] DXGI_DIAG_V2 SECOND: span=1.009s acquire_ok=60 timeouts=69 errors=0 image_returns=60 return_fps=59.44 accumulated=60 estimated_present_fps=59.44 pointer_updates=0 pointer_only=0 buffer_reuse=0 gap_avg=16.659ms gap_max=17.358ms
+frame=  506 fps= 59 q=-0.0 size=N/A time=00:00:08.47 bitrate=N/A speed=0.997x elapsed=0:00:08.50    frame=  536 fps= 60 q=-0.0 size=N/A time=00:00:08.97 bitrate=N/A speed=0.997x elapsed=0:00:09.00    [Parsed_ddagrab_0 @ 000000634e7792c0] DXGI_DIAG_V2 SECOND: span=1.007s acquire_ok=61 timeouts=67 errors=0 image_returns=61 return_fps=60.59 accumulated=61 estimated_present_fps=60.59 pointer_updates=0 pointer_only=0 buffer_reuse=0 gap_avg=16.666ms gap_max=17.796ms
+frame=  566 fps= 60 q=-0.0 size=N/A time=00:00:09.47 bitrate=N/A speed=0.997x elapsed=0:00:09.50    [Parsed_ddagrab_0 @ 000000634e7792c0] DXGI_DIAG_V2 SECOND: span=1.001s acquire_ok=60 timeouts=68 errors=0 image_returns=60 return_fps=59.97 accumulated=60 estimated_present_fps=59.97 pointer_updates=0 pointer_only=0 buffer_reuse=0 gap_avg=16.667ms gap_max=17.838ms
+frame=  626 fps= 60 q=-0.0 size=N/A time=00:00:10.47 bitrate=N/A speed=0.997x elapsed=0:00:10.50    frame=  656 fps= 60 q=-0.0 size=N/A time=00:00:10.97 bitrate=N/A speed=0.997x elapsed=0:00:11.00    [Parsed_ddagrab_0 @ 000000634e7792c0] DXGI_DIAG_V2 SECOND: span=1.008s acquire_ok=60 timeouts=74 errors=0 image_returns=60 return_fps=59.51 accumulated=60 estimated_present_fps=59.51 pointer_updates=0 pointer_only=0 buffer_reuse=0 gap_avg=16.665ms gap_max=18.012ms
+frame=  686 fps= 60 q=-0.0 size=N/A time=00:00:11.47 bitrate=N/A speed=0.997x elapsed=0:00:11.50    frame=  716 fps= 60 q=-0.0 size=N/A time=00:00:11.97 bitrate=N/A speed=0.997x elapsed=0:00:12.00    [Parsed_ddagrab_0 @ 000000634e7792c0] DXGI_DIAG_V2 SECOND: span=1.008s acquire_ok=61 timeouts=68 errors=0 image_returns=61 return_fps=60.52 accumulated=61 estimated_present_fps=60.52 pointer_updates=0 pointer_only=0 buffer_reuse=0 gap_avg=16.664ms gap_max=18.087ms
+frame=  746 fps= 60 q=-0.0 size=N/A time=00:00:12.47 bitrate=N/A speed=0.997x elapsed=0:00:12.50    frame=  776 fps= 60 q=-0.0 size=N/A time=00:00:12.97 bitrate=N/A speed=0.997x elapsed=0:00:13.00    [Parsed_ddagrab_0 @ 000000634e7792c0] DXGI_DIAG_V2 SECOND: span=1.000s acquire_ok=60 timeouts=69 errors=0 image_returns=60 return_fps=59.98 accumulated=60 estimated_present_fps=59.98 pointer_updates=0 pointer_only=0 buffer_reuse=0 gap_avg=16.678ms gap_max=17.889ms
+frame=  836 fps= 60 q=-0.0 size=N/A time=00:00:13.97 bitrate=N/A speed=0.998x elapsed=0:00:14.00    [Parsed_ddagrab_0 @ 000000634e7792c0] DXGI_DIAG_V2 SECOND: span=1.000s acquire_ok=60 timeouts=67 errors=0 image_returns=60 return_fps=59.98 accumulated=60 estimated_present_fps=59.98 pointer_updates=0 pointer_only=0 buffer_reuse=0 gap_avg=16.654ms gap_max=18.486ms
+frame=  866 fps= 60 q=-0.0 size=N/A time=00:00:14.47 bitrate=N/A speed=0.998x elapsed=0:00:14.51    frame=  896 fps= 60 q=-0.0 size=N/A time=00:00:14.97 bitrate=N/A speed=0.998x elapsed=0:00:15.01    [fc#0 @ 000000634e8e8700] Filtergraph returned EOF, finishing
+[fc#0 @ 000000634e8e8700] All consumers returned EOF
+[Parsed_ddagrab_0 @ 000000634e7792c0] DXGI_DIAG_V2 SECOND: span=0.951s acquire_ok=57 timeouts=64 errors=0 image_returns=57 return_fps=59.91 accumulated=57 estimated_present_fps=59.91 pointer_updates=0 pointer_only=0 buffer_reuse=0 gap_avg=16.668ms gap_max=18.325ms
+[Parsed_ddagrab_0 @ 000000634e7792c0] DXGI_DIAG_V2 SUMMARY: duration=15.016s acquire_calls=1917 success=898 timeouts=1019 errors=0 acquire_avg=6.791ms acquire_max=9.908ms
+[Parsed_ddagrab_0 @ 000000634e7792c0] DXGI_DIAG_V2 IMAGE: image_returns=898 return_rate=59.80/s accumulated_frames=900 estimated_present_rate=59.94/s accumulated_extra=2 multi_accum_events=1 accumulated_max=3
+[Parsed_ddagrab_0 @ 000000634e7792c0] DXGI_DIAG_V2 INTERVALS: samples=897 avg=16.703ms min=14.724ms max=33.575ms nonpositive=0 bins_ms={<8:0,8-12:0,12-16:55,16-20:840,20-33:0,33-50:2,>=50:0}
+[Parsed_ddagrab_0 @ 000000634e7792c0] DXGI_DIAG_V2 POINTER/METADATA: mouse_updates=0 pointer_only=0 no_image_no_pointer=0 buffer_reuse=0 shape_updates=0 rects_coalesced=0 protected_masked=0 metadata_bytes_total=14368 metadata_bytes_max=16 zero_present=0 zero_accum=0 present_accum_mismatch=0
+[vost#0:0/wrapped_avframe @ 000000634e8e9dc0] [enc:wrapped_avframe @ 000000634e8edb00] Encoder thread received EOF
+[vost#0:0/wrapped_avframe @ 000000634e8e9dc0] Terminating thread with success
+[out#0/null @ 000000634e777240] All streams finished
+[out#0/null @ 000000634e777240] Terminating thread with success
+[fc#0 @ 000000634e8e8700] Terminating thread with success
+[out#0/null @ 000000634e777240] Output file #0 (NUL):
+[out#0/null @ 000000634e777240]   Output stream #0:0 (video): 898 frames encoded; 898 packets muxed (380752 bytes); 
+[out#0/null @ 000000634e777240]   Total: 898 packets (380752 bytes) muxed
+[out#0/null @ 000000634e777240] video:372KiB audio:0KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
+frame=  898 fps= 60 q=-0.0 Lsize=N/A time=00:00:15.00 bitrate=N/A speed=0.996x elapsed=0:00:15.06    
+bench: utime=0.594s stime=0.312s rtime=15.068s
+bench: maxrss=16932KiB
+
+Exiting with exit code 0

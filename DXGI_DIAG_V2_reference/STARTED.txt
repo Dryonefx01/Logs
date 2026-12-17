@@ -1,0 +1,4 @@
+DXGI diagnostics V2 started
+Date: 30/11/2026 21:00:11,62
+Duration per stage: 15 seconds
+Run: reference
