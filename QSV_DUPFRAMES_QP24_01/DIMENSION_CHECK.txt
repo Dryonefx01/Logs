@@ -1,0 +1,36 @@
+===== control_A_dup0_15s.mp4 =====
+codec_name=h264
+width=1366
+height=768
+coded_width=1366
+coded_height=768
+sample_aspect_ratio=1:1
+display_aspect_ratio=683:384
+pix_fmt=yuvj420p
+color_range=pc
+color_space=bt709
+
+===== candidate_B_dup1_15s.mp4 =====
+codec_name=h264
+width=1366
+height=768
+coded_width=1366
+coded_height=768
+sample_aspect_ratio=1:1
+display_aspect_ratio=683:384
+pix_fmt=yuvj420p
+color_range=pc
+color_space=bt709
+
+===== control_C_dup0_15s.mp4 =====
+codec_name=h264
+width=1366
+height=768
+coded_width=1366
+coded_height=768
+sample_aspect_ratio=1:1
+display_aspect_ratio=683:384
+pix_fmt=yuvj420p
+color_range=pc
+color_space=bt709
+
