@@ -1,0 +1,104 @@
+Test: async_depth=4
+Date: 30/11/2026 23:07:53,71
+Executable: C:\bin\ffmpeg_d3d11_dxgi_diag.exe
+Reference: C:\bin\DXGI_reference_60fps.mp4
+Duration: 15 seconds
+
+[QSV @ 000000fb011e9400] Use Intel(R) Media SDK to create MFX session, API version is 1.35, the required implementation version is 1.3
+[QSV @ 000000fb011e9400] Initialize MFX session: implementation version is 1.11
+[out#0/null @ 000000fb011e7c00] Adding streams from explicit maps...
+[out#0/null @ 000000fb011e7c00] Creating output stream from an explicitly mapped complex filtergraph 0, output [v]
+[vost#0:0/h264_qsv @ 000000fb02798000] Created video stream from complex filtergraph 0:[format:default]
+Stream mapping:
+  format:default -> Stream #0:0 (h264_qsv)
+[vost#0:0/h264_qsv @ 000000fb02798000] Starting thread...
+[fc#0 @ 000000fb011ea780] Starting thread...
+Press [q] to stop, [?] for help
+[Parsed_ddagrab_0 @ 000000fb0279abc0] Using provided hw_device_ctx
+[Parsed_ddagrab_0 @ 000000fb0279abc0] Opened dxgi output 0 with dimensions 1366x768
+[Parsed_ddagrab_0 @ 000000fb0279abc0] Updated pointer shape texture
+[Parsed_ddagrab_0 @ 000000fb0279abc0] Probed 8 bit RGB frame format
+[Parsed_ddagrab_0 @ 000000fb0279abc0] DXGI_DIAG_V2: enabled; QPC frequency=1546232 ticks/s.
+[Parsed_scale_d3d11_1 @ 000000fb0279acc0] D3D11 scale config: 1366x768 -> 1366x768
+[QSV @ 000000fb027a3b40] Use Intel(R) Media SDK to create MFX session, API version is 1.35, the required implementation version is 1.3
+[QSV @ 000000fb027a3b40] Initialize MFX session: implementation version is 1.11
+[Parsed_scale_d3d11_1 @ 000000fb0279acc0] Configuring D3D11 video processor: 1366x768 -> 1366x768
+[Parsed_scale_d3d11_1 @ 000000fb0279acc0] D3D11 processor capabilities: DeviceCaps=0x0000001C, nominal_range=supported
+[Parsed_scale_d3d11_1 @ 000000fb0279acc0] D3D11 video processor successfully configured
+[Parsed_scale_d3d11_1 @ 000000fb0279acc0] D3D11 output color: matrix=BT.709, range=full
+[vost#0:0/h264_qsv @ 000000fb02798000] [enc:h264_qsv @ 000000fb02798880] Using input frames context (format qsv) with h264_qsv encoder.
+[h264_qsv @ 000000fb02798980] Encoder: input is video memory surface
+[h264_qsv @ 000000fb02798980] Use Intel(R) Media SDK to create MFX session, the required implementation version is 1.11
+[h264_qsv @ 000000fb02798980] Using the constant quantization parameter (CQP) by default. Please use the global_quality option and other options for a quality-based mode or the b option and other options for a bitrate-based mode if the default is not the desired choice.
+[h264_qsv @ 000000fb02798980] Using the constant quantization parameter (CQP) ratecontrol method
+[h264_qsv @ 000000fb02798980] profile: avc main; level: 42
+[h264_qsv @ 000000fb02798980] GopPicSize: 120; GopRefDist: 1; GopOptFlag: closed; IdrInterval: 0
+[h264_qsv @ 000000fb02798980] TargetUsage: 7; RateControlMethod: CQP
+[h264_qsv @ 000000fb02798980] QPI: 20; QPP: 26; QPB: 33
+[h264_qsv @ 000000fb02798980] NumSlice: 1; NumRefFrame: 1
+[h264_qsv @ 000000fb02798980] RateDistortionOpt: OFF
+[h264_qsv @ 000000fb02798980] RecoveryPointSEI: unknown
+[h264_qsv @ 000000fb02798980] VDENC: unknown
+[h264_qsv @ 000000fb02798980] Entropy coding: CABAC; MaxDecFrameBuffering: 1
+[h264_qsv @ 000000fb02798980] NalHrdConformance: OFF; SingleSeiNalUnit: ON; VuiVclHrdParameters: OFF VuiNalHrdParameters: OFF
+[h264_qsv @ 000000fb02798980] FrameRateExtD: 1; FrameRateExtN: 60 
+[h264_qsv @ 000000fb02798980] IntRefType: 0; IntRefCycleSize: 0; IntRefQPDelta: 0
+[h264_qsv @ 000000fb02798980] MaxFrameSize: 396288; MaxSliceSize: 0
+[h264_qsv @ 000000fb02798980] BitrateLimit: ON; MBBRC: OFF; ExtBRC: unknown
+[h264_qsv @ 000000fb02798980] Trellis: auto
+[h264_qsv @ 000000fb02798980] RepeatPPS: OFF; NumMbPerSlice: 0; LookAheadDS: unknown
+[h264_qsv @ 000000fb02798980] AdaptiveI: unknown; AdaptiveB: unknown; BRefType:off
+[h264_qsv @ 000000fb02798980] MinQPI: 0; MaxQPI: 0; MinQPP: 0; MaxQPP: 0; MinQPB: 0; MaxQPB: 0
+[h264_qsv @ 000000fb02798980] DisableDeblockingIdc: 0 
+[h264_qsv @ 000000fb02798980] SkipFrame: no_skip
+[h264_qsv @ 000000fb02798980] PRefType: default
+[h264_qsv @ 000000fb02798980] TransformSkip: unknown 
+[h264_qsv @ 000000fb02798980] IntRefCycleDist: 0
+[h264_qsv @ 000000fb02798980] LowDelayBRC: unknown
+[h264_qsv @ 000000fb02798980] MaxFrameSizeI: 0; MaxFrameSizeP: 0
+[h264_qsv @ 000000fb02798980] ScenarioInfo: 0
+Output #0, null, to 'NUL':
+  Metadata:
+    encoder         : Lavf63.16.100
+  Stream #0:0: Video: h264, 1 reference frame, nv12(pc, bt709/bt709/iec61966-2-1, progressive), 1366x768 [SAR 1:1 DAR 683:384], q=2-31, 60 fps, 1000k tbn
+    Metadata:
+      encoder         : Lavc63.24.100 h264_qsv
+    Side data:
+      CPB properties: bitrate max/min/avg: 0/0/0 buffer size: 0 vbv_delay: N/A
+[out#0/null @ 000000fb011e7c00] Starting thread...
+[Parsed_ddagrab_0 @ 000000fb0279abc0] Updated pointer shape texture
+frame=   15 fps=0.0 q=26.0 size=N/A time=00:00:00.34 bitrate=N/A speed=0.687x elapsed=0:00:00.50    frame=   42 fps= 42 q=26.0 size=N/A time=00:00:00.87 bitrate=N/A speed=0.876x elapsed=0:00:01.00    [Parsed_ddagrab_0 @ 000000fb0279abc0] DXGI_DIAG_V2 SECOND: span=1.004s acquire_ok=47 timeouts=58 errors=0 image_returns=47 return_fps=46.84 accumulated=50 estimated_present_fps=49.83 pointer_updates=1 pointer_only=0 buffer_reuse=0 gap_avg=20.296ms gap_max=33.675ms
+frame=   67 fps= 45 q=26.0 size=N/A time=00:00:01.35 bitrate=N/A speed=0.905x elapsed=0:00:01.50    frame=   92 fps= 46 q=26.0 size=N/A time=00:00:01.82 bitrate=N/A speed=0.912x elapsed=0:00:02.00    [Parsed_ddagrab_0 @ 000000fb0279abc0] DXGI_DIAG_V2 SECOND: span=1.007s acquire_ok=51 timeouts=48 errors=0 image_returns=51 return_fps=50.64 accumulated=55 estimated_present_fps=54.61 pointer_updates=0 pointer_only=0 buffer_reuse=0 gap_avg=19.333ms gap_max=35.491ms
+frame=  118 fps= 47 q=26.0 size=N/A time=00:00:02.34 bitrate=N/A speed=0.936x elapsed=0:00:02.50    frame=  143 fps= 48 q=26.0 size=N/A time=00:00:02.82 bitrate=N/A speed=0.941x elapsed=0:00:03.00    [Parsed_ddagrab_0 @ 000000fb0279abc0] DXGI_DIAG_V2 SECOND: span=1.008s acquire_ok=53 timeouts=47 errors=0 image_returns=53 return_fps=52.57 accumulated=57 estimated_present_fps=56.54 pointer_updates=0 pointer_only=0 buffer_reuse=0 gap_avg=19.149ms gap_max=34.710ms
+frame=  171 fps= 49 q=26.0 size=N/A time=00:00:03.34 bitrate=N/A speed=0.954x elapsed=0:00:03.50    frame=  197 fps= 49 q=26.0 size=N/A time=00:00:03.82 bitrate=N/A speed=0.955x elapsed=0:00:04.00    [Parsed_ddagrab_0 @ 000000fb0279abc0] DXGI_DIAG_V2 SECOND: span=1.000s acquire_ok=54 timeouts=44 errors=0 image_returns=54 return_fps=53.98 accumulated=57 estimated_present_fps=56.98 pointer_updates=0 pointer_only=0 buffer_reuse=0 gap_avg=18.535ms gap_max=33.488ms
+frame=  224 fps= 50 q=26.0 size=N/A time=00:00:04.32 bitrate=N/A speed=0.96x elapsed=0:00:04.50    frame=  251 fps= 50 q=26.0 size=N/A time=00:00:04.84 bitrate=N/A speed=0.967x elapsed=0:00:05.00    [Parsed_ddagrab_0 @ 000000fb0279abc0] DXGI_DIAG_V2 SECOND: span=1.004s acquire_ok=52 timeouts=40 errors=0 image_returns=52 return_fps=51.80 accumulated=56 estimated_present_fps=55.78 pointer_updates=0 pointer_only=0 buffer_reuse=0 gap_avg=19.208ms gap_max=47.491ms
+frame=  278 fps= 50 q=26.0 size=N/A time=00:00:05.34 bitrate=N/A speed=0.97x elapsed=0:00:05.50    frame=  306 fps= 51 q=26.0 size=N/A time=00:00:05.85 bitrate=N/A speed=0.975x elapsed=0:00:06.00    [Parsed_ddagrab_0 @ 000000fb0279abc0] DXGI_DIAG_V2 SECOND: span=1.005s acquire_ok=55 timeouts=38 errors=0 image_returns=55 return_fps=54.75 accumulated=57 estimated_present_fps=56.74 pointer_updates=0 pointer_only=0 buffer_reuse=0 gap_avg=18.191ms gap_max=33.712ms
+frame=  333 fps= 51 q=26.0 size=N/A time=00:00:06.37 bitrate=N/A speed=0.98x elapsed=0:00:06.50    frame=  358 fps= 51 q=26.0 size=N/A time=00:00:06.82 bitrate=N/A speed=0.974x elapsed=0:00:07.01    [Parsed_ddagrab_0 @ 000000fb0279abc0] DXGI_DIAG_V2 SECOND: span=1.008s acquire_ok=54 timeouts=42 errors=0 image_returns=54 return_fps=53.58 accumulated=58 estimated_present_fps=57.55 pointer_updates=0 pointer_only=0 buffer_reuse=0 gap_avg=18.512ms gap_max=35.588ms
+frame=  386 fps= 51 q=26.0 size=N/A time=00:00:07.34 bitrate=N/A speed=0.978x elapsed=0:00:07.51    frame=  415 fps= 52 q=26.0 size=N/A time=00:00:07.84 bitrate=N/A speed=0.979x elapsed=0:00:08.01    [Parsed_ddagrab_0 @ 000000fb0279abc0] DXGI_DIAG_V2 SECOND: span=1.008s acquire_ok=55 timeouts=46 errors=0 image_returns=55 return_fps=54.56 accumulated=58 estimated_present_fps=57.54 pointer_updates=0 pointer_only=0 buffer_reuse=0 gap_avg=18.518ms gap_max=49.886ms
+frame=  439 fps= 52 q=26.0 size=N/A time=00:00:08.32 bitrate=N/A speed=0.978x elapsed=0:00:08.51    frame=  468 fps= 52 q=26.0 size=N/A time=00:00:08.86 bitrate=N/A speed=0.983x elapsed=0:00:09.01    [Parsed_ddagrab_0 @ 000000fb0279abc0] DXGI_DIAG_V2 SECOND: span=1.002s acquire_ok=54 timeouts=44 errors=0 image_returns=54 return_fps=53.87 accumulated=58 estimated_present_fps=57.86 pointer_updates=0 pointer_only=0 buffer_reuse=0 gap_avg=18.768ms gap_max=33.976ms
+frame=  493 fps= 52 q=26.0 size=N/A time=00:00:09.32 bitrate=N/A speed=0.98x elapsed=0:00:09.51    frame=  521 fps= 52 q=26.0 size=N/A time=00:00:09.85 bitrate=N/A speed=0.984x elapsed=0:00:10.01    [Parsed_ddagrab_0 @ 000000fb0279abc0] DXGI_DIAG_V2 SECOND: span=1.006s acquire_ok=54 timeouts=46 errors=0 image_returns=54 return_fps=53.69 accumulated=57 estimated_present_fps=56.67 pointer_updates=0 pointer_only=0 buffer_reuse=0 gap_avg=18.526ms gap_max=33.681ms
+frame=  545 fps= 52 q=26.0 size=N/A time=00:00:10.31 bitrate=N/A speed=0.981x elapsed=0:00:10.51    frame=  574 fps= 52 q=26.0 size=N/A time=00:00:10.85 bitrate=N/A speed=0.986x elapsed=0:00:11.01    [Parsed_ddagrab_0 @ 000000fb0279abc0] DXGI_DIAG_V2 SECOND: span=1.008s acquire_ok=52 timeouts=44 errors=0 image_returns=52 return_fps=51.58 accumulated=58 estimated_present_fps=57.53 pointer_updates=0 pointer_only=0 buffer_reuse=0 gap_avg=19.232ms gap_max=33.786ms
+frame=  599 fps= 52 q=26.0 size=N/A time=00:00:11.34 bitrate=N/A speed=0.985x elapsed=0:00:11.51    frame=  626 fps= 52 q=26.0 size=N/A time=00:00:11.82 bitrate=N/A speed=0.984x elapsed=0:00:12.01    [Parsed_ddagrab_0 @ 000000fb0279abc0] DXGI_DIAG_V2 SECOND: span=1.000s acquire_ok=54 timeouts=46 errors=0 image_returns=54 return_fps=53.97 accumulated=60 estimated_present_fps=59.97 pointer_updates=0 pointer_only=0 buffer_reuse=0 gap_avg=18.511ms gap_max=34.100ms
+frame=  653 fps= 52 q=26.0 size=N/A time=00:00:12.32 bitrate=N/A speed=0.985x elapsed=0:00:12.51    frame=  682 fps= 52 q=26.0 size=N/A time=00:00:12.85 bitrate=N/A speed=0.988x elapsed=0:00:13.02    [Parsed_ddagrab_0 @ 000000fb0279abc0] DXGI_DIAG_V2 SECOND: span=1.003s acquire_ok=54 timeouts=38 errors=0 image_returns=54 return_fps=53.86 accumulated=60 estimated_present_fps=59.85 pointer_updates=0 pointer_only=0 buffer_reuse=0 gap_avg=18.831ms gap_max=33.963ms
+frame=  709 fps= 52 q=26.0 size=N/A time=00:00:13.35 bitrate=N/A speed=0.988x elapsed=0:00:13.52    frame=  737 fps= 53 q=26.0 size=N/A time=00:00:13.87 bitrate=N/A speed=0.99x elapsed=0:00:14.02    [Parsed_ddagrab_0 @ 000000fb0279abc0] DXGI_DIAG_V2 SECOND: span=1.006s acquire_ok=55 timeouts=57 errors=0 image_returns=55 return_fps=54.70 accumulated=57 estimated_present_fps=56.68 pointer_updates=0 pointer_only=0 buffer_reuse=0 gap_avg=18.181ms gap_max=33.682ms
+frame=  761 fps= 52 q=26.0 size=N/A time=00:00:14.32 bitrate=N/A speed=0.986x elapsed=0:00:14.52    frame=  792 fps= 53 q=26.0 size=N/A time=00:00:14.87 bitrate=N/A speed=0.99x elapsed=0:00:15.02    [fc#0 @ 000000fb011ea780] Filtergraph returned EOF, finishing
+[fc#0 @ 000000fb011ea780] All consumers returned EOF
+[vost#0:0/h264_qsv @ 000000fb02798000] [enc:h264_qsv @ 000000fb02798880] Encoder thread received EOF
+[Parsed_ddagrab_0 @ 000000fb0279abc0] DXGI_DIAG_V2 SECOND: span=0.968s acquire_ok=53 timeouts=44 errors=0 image_returns=53 return_fps=54.75 accumulated=56 estimated_present_fps=57.85 pointer_updates=0 pointer_only=0 buffer_reuse=0 gap_avg=18.237ms gap_max=33.355ms
+[Parsed_ddagrab_0 @ 000000fb0279abc0] DXGI_DIAG_V2 SUMMARY: duration=15.037s acquire_calls=1479 success=797 timeouts=682 errors=0 acquire_avg=8.225ms acquire_max=29.342ms
+[Parsed_ddagrab_0 @ 000000fb0279abc0] DXGI_DIAG_V2 IMAGE: image_returns=797 return_rate=53.00/s accumulated_frames=854 estimated_present_rate=56.80/s accumulated_extra=57 multi_accum_events=55 accumulated_max=3
+[Parsed_ddagrab_0 @ 000000fb0279abc0] DXGI_DIAG_V2 INTERVALS: samples=796 avg=18.781ms min=12.111ms max=49.886ms nonpositive=0 bins_ms={<8:0,8-12:0,12-16:119,16-20:572,20-33:45,33-50:60,>=50:0}
+[Parsed_ddagrab_0 @ 000000fb0279abc0] DXGI_DIAG_V2 POINTER/METADATA: mouse_updates=1 pointer_only=0 no_image_no_pointer=0 buffer_reuse=0 shape_updates=1 rects_coalesced=0 protected_masked=0 metadata_bytes_total=12752 metadata_bytes_max=16 zero_present=0 zero_accum=0 present_accum_mismatch=0
+[fc#0 @ 000000fb011ea780] Terminating thread with success
+[vost#0:0/h264_qsv @ 000000fb02798000] Terminating thread with success
+[out#0/null @ 000000fb011e7c00] All streams finished
+[out#0/null @ 000000fb011e7c00] Terminating thread with success
+[out#0/null @ 000000fb011e7c00] Output file #0 (NUL):
+[out#0/null @ 000000fb011e7c00]   Output stream #0:0 (video): 797 frames encoded; 797 packets muxed (14126462 bytes); 
+[out#0/null @ 000000fb011e7c00]   Total: 797 packets (14126462 bytes) muxed
+[out#0/null @ 000000fb011e7c00] video:13795KiB audio:0KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
+frame=  797 fps= 53 q=26.0 Lsize=N/A time=00:00:14.98 bitrate=N/A speed=0.994x elapsed=0:00:15.07    
+bench: utime=1.219s stime=0.797s rtime=15.078s
+bench: maxrss=45496KiB
+
+Exiting with exit code 0
