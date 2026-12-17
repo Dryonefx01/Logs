@@ -1,0 +1,60 @@
+QSV H.264 CQP - RESUMEN DE BATERIA
+Duracion por prueba: 15 segundos
+Secuencia: control QP26 inicial, QP24, QP22, control QP26 final
+Ruta: DDAgrab D3D11 - scale_d3d11 BT.709 Full - hwmap directo - H.264 QSV
+Opciones fijas: async_depth=1; preset=veryfast; GOP=120; B-frames=0; fps_mode=passthrough
+
+
+===== control_pre_qp26 - QP 26 =====
+[h264_qsv @ 00000011bb3edd40] TargetUsage: 7; RateControlMethod: CQP
+[h264_qsv @ 00000011bb3edd40] QPI: 20; QPP: 26; QPB: 33
+[h264_qsv @ 00000011bb3edd40] MinQPI: 0; MaxQPI: 0; MinQPP: 0; MaxQPP: 0; MinQPB: 0; MaxQPB: 0
+[Parsed_ddagrab_0 @ 00000011bb0ac500] DXGI_DIAG_V2 SUMMARY: duration=15.037s acquire_calls=1044 success=846 timeouts=198 errors=0 acquire_avg=4.414ms acquire_max=10.269ms
+[Parsed_ddagrab_0 @ 00000011bb0ac500] DXGI_DIAG_V2 IMAGE: image_returns=846 return_rate=56.26/s accumulated_frames=890 estimated_present_rate=59.19/s accumulated_extra=44 multi_accum_events=40 accumulated_max=6
+[out#0/mp4 @ 00000011bb066ec0]   Output stream #0:0 (video): 846 frames encoded; 846 packets muxed (15163649 bytes); 
+frame=  846 fps= 56 q=26.0 Lsize=   14820KiB time=00:00:14.98 bitrate=8101.5kbits/s speed=0.989x elapsed=0:00:15.15    
+bench: utime=1.359s stime=1.078s rtime=15.153s
+bench: maxrss=36416KiB
+File size in bytes: 15175683
+Exit code: 0
+
+===== candidate_qp24 - QP 24 =====
+[h264_qsv @ 0000002c1646dd40] TargetUsage: 7; RateControlMethod: CQP
+[h264_qsv @ 0000002c1646dd40] QPI: 19; QPP: 24; QPB: 31
+[h264_qsv @ 0000002c1646dd40] MinQPI: 0; MaxQPI: 0; MinQPP: 0; MaxQPP: 0; MinQPB: 0; MaxQPB: 0
+[Parsed_ddagrab_0 @ 0000002c1637c540] DXGI_DIAG_V2 SUMMARY: duration=15.033s acquire_calls=914 success=888 timeouts=26 errors=0 acquire_avg=3.078ms acquire_max=8.454ms
+[Parsed_ddagrab_0 @ 0000002c1637c540] DXGI_DIAG_V2 IMAGE: image_returns=888 return_rate=59.07/s accumulated_frames=899 estimated_present_rate=59.80/s accumulated_extra=11 multi_accum_events=7 accumulated_max=6
+[out#0/mp4 @ 0000002c16336200]   Output stream #0:0 (video): 888 frames encoded; 888 packets muxed (19082527 bytes); 
+frame=  888 fps= 59 q=24.0 Lsize=   18648KiB time=00:00:14.98 bitrate=10194.3kbits/s speed=0.99x elapsed=0:00:15.14    
+bench: utime=1.391s stime=0.828s rtime=15.143s
+bench: maxrss=36396KiB
+File size in bytes: 19095163
+Exit code: 0
+
+===== candidate_qp22 - QP 22 =====
+[h264_qsv @ 000000c4d49bdf00] TargetUsage: 7; RateControlMethod: CQP
+[h264_qsv @ 000000c4d49bdf00] QPI: 17; QPP: 22; QPB: 28
+[h264_qsv @ 000000c4d49bdf00] MinQPI: 0; MaxQPI: 0; MinQPP: 0; MaxQPP: 0; MinQPB: 0; MaxQPB: 0
+[Parsed_ddagrab_0 @ 000000c4d613c4c0] DXGI_DIAG_V2 SUMMARY: duration=15.034s acquire_calls=1041 success=836 timeouts=205 errors=0 acquire_avg=3.720ms acquire_max=8.944ms
+[Parsed_ddagrab_0 @ 000000c4d613c4c0] DXGI_DIAG_V2 IMAGE: image_returns=836 return_rate=55.61/s accumulated_frames=875 estimated_present_rate=58.20/s accumulated_extra=39 multi_accum_events=35 accumulated_max=6
+[out#0/mp4 @ 000000c4d60f6a80]   Output stream #0:0 (video): 836 frames encoded; 836 packets muxed (21520425 bytes); 
+frame=  836 fps= 55 q=22.0 Lsize=   21028KiB time=00:00:14.98 bitrate=11494.9kbits/s speed=0.988x elapsed=0:00:15.16    
+bench: utime=1.422s stime=1.062s rtime=15.165s
+bench: maxrss=36380KiB
+File size in bytes: 21532421
+Exit code: 0
+
+===== control_post_qp26 - QP 26 =====
+[h264_qsv @ 0000008d96a1b380] TargetUsage: 7; RateControlMethod: CQP
+[h264_qsv @ 0000008d96a1b380] QPI: 20; QPP: 26; QPB: 33
+[h264_qsv @ 0000008d96a1b380] MinQPI: 0; MaxQPI: 0; MinQPP: 0; MaxQPP: 0; MinQPB: 0; MaxQPB: 0
+[Parsed_ddagrab_0 @ 0000008d96a19640] DXGI_DIAG_V2 SUMMARY: duration=15.033s acquire_calls=1193 success=771 timeouts=422 errors=0 acquire_avg=5.294ms acquire_max=12.457ms
+[Parsed_ddagrab_0 @ 0000008d96a19640] DXGI_DIAG_V2 IMAGE: image_returns=771 return_rate=51.29/s accumulated_frames=828 estimated_present_rate=55.08/s accumulated_extra=57 multi_accum_events=54 accumulated_max=5
+[out#0/mp4 @ 0000008d96a16440]   Output stream #0:0 (video): 771 frames encoded; 771 packets muxed (13790554 bytes); 
+frame=  771 fps= 51 q=26.0 Lsize=   13478KiB time=00:00:14.98 bitrate=7367.6kbits/s speed=0.99x elapsed=0:00:15.14    
+bench: utime=1.531s stime=1.281s rtime=15.146s
+bench: maxrss=36384KiB
+File size in bytes: 13801665
+Exit code: 0
+
+BATERIA COMPLETADA: se ejecutaron todos los perfiles programados.
