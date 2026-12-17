@@ -1,0 +1,54 @@
+Test: QSV H.264 ICQ Quality 20, async_depth=1
+Date: 30/11/2026 23:37:45,16
+Executable: C:\bin\ffmpeg_d3d11_dxgi_diag.exe
+Reference: C:\bin\DXGI_reference_60fps.mp4
+Duration: 15 seconds
+Requested mode: ICQ, global_quality=20
+
+[QSV @ 00000076053ea540] Use Intel(R) Media SDK to create MFX session, API version is 1.35, the required implementation version is 1.3
+[QSV @ 00000076053ea540] Initialize MFX session: implementation version is 1.11
+[out#0/null @ 00000076053e7d00] Adding streams from explicit maps...
+[out#0/null @ 00000076053e7d00] Creating output stream from an explicitly mapped complex filtergraph 0, output [v]
+[vost#0:0/h264_qsv @ 0000007606c2aa00] Created video stream from complex filtergraph 0:[format:default]
+Stream mapping:
+  format:default -> Stream #0:0 (h264_qsv)
+[vost#0:0/h264_qsv @ 0000007606c2aa00] Starting thread...
+[fc#0 @ 00000076053eac40] Starting thread...
+Press [q] to stop, [?] for help
+[Parsed_ddagrab_0 @ 0000007606c2cfc0] Using provided hw_device_ctx
+[Parsed_ddagrab_0 @ 0000007606c2cfc0] Opened dxgi output 0 with dimensions 1366x768
+[Parsed_ddagrab_0 @ 0000007606c2cfc0] Updated pointer shape texture
+[Parsed_ddagrab_0 @ 0000007606c2cfc0] Probed 8 bit RGB frame format
+[Parsed_ddagrab_0 @ 0000007606c2cfc0] DXGI_DIAG_V2: enabled; QPC frequency=1546232 ticks/s.
+[Parsed_scale_d3d11_1 @ 0000007606c2d440] D3D11 scale config: 1366x768 -> 1366x768
+[QSV @ 0000007606c310c0] Use Intel(R) Media SDK to create MFX session, API version is 1.35, the required implementation version is 1.3
+[QSV @ 0000007606c310c0] Initialize MFX session: implementation version is 1.11
+[Parsed_scale_d3d11_1 @ 0000007606c2d440] Configuring D3D11 video processor: 1366x768 -> 1366x768
+[Parsed_scale_d3d11_1 @ 0000007606c2d440] D3D11 processor capabilities: DeviceCaps=0x0000001C, nominal_range=supported
+[Parsed_scale_d3d11_1 @ 0000007606c2d440] D3D11 video processor successfully configured
+[Parsed_scale_d3d11_1 @ 0000007606c2d440] D3D11 output color: matrix=BT.709, range=full
+[vost#0:0/h264_qsv @ 0000007606c2aa00] [enc:h264_qsv @ 0000007606c296c0] Using input frames context (format qsv) with h264_qsv encoder.
+[h264_qsv @ 0000007606c297c0] Encoder: input is video memory surface
+[h264_qsv @ 0000007606c297c0] Use Intel(R) Media SDK to create MFX session, the required implementation version is 1.11
+[h264_qsv @ 0000007606c297c0] Using the intelligent constant quality (ICQ) ratecontrol method
+[h264_qsv @ 0000007606c297c0] Selected ratecontrol mode is unsupported
+[h264_qsv @ 0000007606c297c0] some encoding parameters are not supported by the QSV runtime. Please double check the input parameters.
+[vost#0:0/h264_qsv @ 0000007606c2aa00] [enc:h264_qsv @ 0000007606c296c0] Error while opening encoder - maybe incorrect parameters such as bit_rate, rate, width or height.
+[fc#0 @ 00000076053eac40] Error sending frames to consumers: Function not implemented
+[Parsed_ddagrab_0 @ 0000007606c2cfc0] DXGI_DIAG_V2 SECOND: span=0.092s acquire_ok=0 timeouts=0 errors=0 image_returns=0 return_fps=0.00 accumulated=0 estimated_present_fps=0.00 pointer_updates=0 pointer_only=0 buffer_reuse=0 gap_avg=0.000ms gap_max=0.000ms
+[Parsed_ddagrab_0 @ 0000007606c2cfc0] DXGI_DIAG_V2 SUMMARY: duration=0.092s acquire_calls=0 success=0 timeouts=0 errors=0 acquire_avg=0.000ms acquire_max=0.000ms
+[Parsed_ddagrab_0 @ 0000007606c2cfc0] DXGI_DIAG_V2 IMAGE: image_returns=0 return_rate=0.00/s accumulated_frames=0 estimated_present_rate=0.00/s accumulated_extra=0 multi_accum_events=0 accumulated_max=0
+[Parsed_ddagrab_0 @ 0000007606c2cfc0] DXGI_DIAG_V2 INTERVALS: samples=0 avg=0.000ms min=0.000ms max=0.000ms nonpositive=0 bins_ms={<8:0,8-12:0,12-16:0,16-20:0,20-33:0,33-50:0,>=50:0}
+[Parsed_ddagrab_0 @ 0000007606c2cfc0] DXGI_DIAG_V2 POINTER/METADATA: mouse_updates=0 pointer_only=0 no_image_no_pointer=0 buffer_reuse=0 shape_updates=0 rects_coalesced=0 protected_masked=0 metadata_bytes_total=0 metadata_bytes_max=0 zero_present=0 zero_accum=0 present_accum_mismatch=0
+[fc#0 @ 00000076053eac40] Task finished with error: Function not implemented
+[vost#0:0/h264_qsv @ 0000007606c2aa00] [enc:h264_qsv @ 0000007606c296c0] Encoder thread received EOF
+[vost#0:0/h264_qsv @ 0000007606c2aa00] [enc:h264_qsv @ 0000007606c296c0] Could not open encoder before EOF
+[vost#0:0/h264_qsv @ 0000007606c2aa00] Task finished with error: Invalid argument
+[vost#0:0/h264_qsv @ 0000007606c2aa00] Terminating thread with error: Invalid argument
+[fc#0 @ 00000076053eac40] Terminating thread with error: Function not implemented
+[out#0/null @ 00000076053e7d00] Nothing was written into output file, because at least one of its streams received no packets.
+frame=    0 fps=0.0 q=0.0 Lsize=       0KiB time=N/A bitrate=N/A speed=N/A elapsed=0:00:00.13    
+bench: maxrss=26532KiB
+Conversion failed!
+
+Exiting with exit code -40
