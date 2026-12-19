@@ -1,0 +1,79 @@
+
+========== ENTORNO ==========
+date=2026-12-19T06:26:12-03:00
+MSYSTEM=MINGW64
+MINGW_PREFIX=/mingw64
+PWD=/home/DryoneFX/ffmpeg-n91-final
+HOME=/home/DryoneFX
+
+-- gcc --version --
+gcc.exe (Rev7, Built by MSYS2 project) 16.2.0
+Copyright (C) 2026 Free Software Foundation, Inc.
+
+-- gcc -dumpmachine --
+x86_64-w64-mingw32
+
+-- g++ --version --
+g++.exe (Rev7, Built by MSYS2 project) 16.2.0
+Copyright (C) 2026 Free Software Foundation, Inc.
+
+========== DETECCION OPCIONAL DEL PROYECTO FFMPEG ==========
+PROJECT=/home/DryoneFX/ffmpeg-n91-final
+CONFIG_FILE=/home/DryoneFX/ffmpeg-n91-final/ffbuild/config.mak
+FFMPEG_BINARY=/home/DryoneFX/ffmpeg-n91-final/ffmpeg.exe
+-- DLL imports of existing FFmpeg binary --
+  ADVAPI32.dll
+  AVICAP32.dll
+  CRYPT32.dll
+  GDI32.dll
+  KERNEL32.dll
+  libgcc_s_seh-1.dll
+  libiconv-2.dll
+  libstdc++-6.dll
+  libwinpthread-1.dll
+  libz-1.dll
+  msvcrt.dll
+  ncrypt.dll
+  ole32.dll
+  OLEAUT32.dll
+  Secur32.dll
+  SHELL32.dll
+  SHLWAPI.dll
+  USER32.dll
+  WS2_32.dll
+-- Current FFmpeg linker configuration --
+FFMPEG_CONFIGURATION=--prefix=/mingw64 --arch=x86_64 --target-os=mingw32 --cpu=generic --enable-static --disable-shared --disable-debug --disable-doc --disable-ffplay --disable-ffprobe --enable-libmfx --disable-d3d12va --enable-filter=ddagrab --enable-filter=scale_d3d11 --enable-filter=hwmap --enable-filter=vpp_qsv --enable-encoder=h264_qsv --enable-indev=lavfi --enable-muxer=mp4 --enable-muxer=flv
+LDFLAGS=  -Wl,--nxcompat,--dynamicbase -Wl,--high-entropy-va -Wl,--as-needed -Wl,-rpath-link=:libswresample:libswscale:libavfilter:libavdevice:libavformat:libavcodec:libavutil
+LDEXEFLAGS= -Wl,--pic-executable,-e,mainCRTStartup -Wl,--image-base,0x140000000
+EXTRALIBS=
+EXTRALIBS-avdevice=-lpsapi -lole32 -lstrmiids -luuid -loleaut32 -lshlwapi -lgdi32 -lm -latomic -lvfw32
+EXTRALIBS-avfilter=-lstdc++ -lm -latomic -lz -luser32 -lmfx -lstdc++ -lole32 -luuid
+EXTRALIBS-avformat=-lm -latomic -lz -lsecur32 -lncrypt -lcrypt32 -lws2_32
+EXTRALIBS-avcodec=-liconv -lm -latomic -lmfuuid -lole32 -lstrmiids -lole32 -luser32 -lz -lmfx -lstdc++ -lole32 -luuid
+EXTRALIBS-avutil=-lm -lz -lmfx -lstdc++ -lole32 -luuid -luser32 -lbcrypt -latomic
+
+========== ARCHIVOS ESTATICOS REQUERIDOS ==========
+FOUND  libgcc.a         C:/msys64/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/libgcc.a (3030766 bytes)
+FOUND  libstdc++.a      C:/msys64/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib/libstdc++.a (8302466 bytes)
+FOUND  libwinpthread.a  C:/msys64/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib/libwinpthread.a (105498 bytes)
+FOUND  libiconv.a       C:/msys64/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib/libiconv.a (1205372 bytes)
+FOUND  libz.a           C:/msys64/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib/libz.a (139426 bytes)
+
+========== BIBLIOTECAS MFX DISPONIBLES (SOLO INVENTARIO) ==========
+/mingw64/lib/libmfx.a
+
+========== PRUEBA REAL DE ENLACE ESTATICO ==========
+Compilando prueba con -static -static-libgcc -static-libstdc++ -pthread -liconv -lz...
+SMOKE_LINK=PASS
+SMOKE_RUN_EXIT_CODE=0
+SMOKE_TEST_DLL_IMPORTS:
+  KERNEL32.dll
+  msvcrt.dll
+SMOKE_RUNTIME_DLLS=NOT_IMPORTED
+
+========== RESULTADO ==========
+FFmpeg original was not modified.
+No configure or make was executed.
+Output directory: /home/DryoneFX/ffmpeg-n91-final/STATIC_LINK_CHECK_02
+Log: /home/DryoneFX/ffmpeg-n91-final/STATIC_LINK_CHECK_02/STATIC_LINK_CHECK_02.log
+FINISHED=YES
