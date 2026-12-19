@@ -1,0 +1,191 @@
+
+========== ENVIRONMENT ==========
+2026-12-19T06:38:08-03:00
+MSYSTEM=MINGW64
+ROOT=/home/DryoneFX/ffmpeg-n91-final
+HOME=/home/DryoneFX
+
+========== SOURCE SAFETY CHECK ==========
+BASE_BRANCH=ffmpeg-n91-final
+BASE_HEAD=74e4393595cf2b5857f0da925c4e0dd74ea306e5
+TRACKED_CHANGES_BEGIN
+ M libavfilter/vf_scale_d3d11.c
+TRACKED_CHANGES_END
+LOCAL_PATCH_FILE=/home/DryoneFX/ffmpeg-n91-final/STATIC_FFMPEG_BUILD_02/scale_d3d11_local.patch
+LOCAL_PATCH_SHA256=701005b8b5ded5f0527a8ddd348107a696a84076d50d52d647e0a0b079a5b4c5
+ libavfilter/vf_scale_d3d11.c | 77 ++++++++++++++++++++++++++++++++++++++++++--
+ 1 file changed, 74 insertions(+), 3 deletions(-)
+Original FFmpeg worktree, executable, and DLLs will not be modified.
+
+========== CREATE ISOLATED WORKTREE ==========
+Preparing worktree (new branch 'ffmpeg-n91-static-02')
+Updating files:  13% (1477/11051)Updating files:  14% (1548/11051)Updating files:  15% (1658/11051)Updating files:  16% (1769/11051)Updating files:  17% (1879/11051)Updating files:  18% (1990/11051)Updating files:  19% (2100/11051)Updating files:  20% (2211/11051)Updating files:  21% (2321/11051)Updating files:  22% (2432/11051)Updating files:  23% (2542/11051)Updating files:  24% (2653/11051)Updating files:  25% (2763/11051)Updating files:  26% (2874/11051)Updating files:  26% (2976/11051)Updating files:  27% (2984/11051)Updating files:  28% (3095/11051)Updating files:  29% (3205/11051)Updating files:  30% (3316/11051)Updating files:  31% (3426/11051)Updating files:  32% (3537/11051)Updating files:  33% (3647/11051)Updating files:  34% (3758/11051)Updating files:  35% (3868/11051)Updating files:  36% (3979/11051)Updating files:  37% (4089/11051)Updating files:  38% (4200/11051)Updating files:  39% (4310/11051)Updating files:  40% (4421/11051)Updating files:  40% (4525/11051)Updating files:  41% (4531/11051)Updating files:  42% (4642/11051)Updating files:  43% (4752/11051)Updating files:  44% (4863/11051)Updating files:  45% (4973/11051)Updating files:  46% (5084/11051)Updating files:  47% (5194/11051)Updating files:  48% (5305/11051)Updating files:  49% (5415/11051)Updating files:  50% (5526/11051)Updating files:  51% (5637/11051)Updating files:  52% (5747/11051)Updating files:  53% (5858/11051)Updating files:  53% (5874/11051)Updating files:  54% (5968/11051)Updating files:  55% (6079/11051)Updating files:  56% (6189/11051)Updating files:  57% (6300/11051)Updating files:  58% (6410/11051)Updating files:  59% (6521/11051)Updating files:  60% (6631/11051)Updating files:  61% (6742/11051)Updating files:  62% (6852/11051)Updating files:  63% (6963/11051)Updating files:  64% (7073/11051)Updating files:  65% (7184/11051)Updating files:  66% (7294/11051)Updating files:  67% (7405/11051)Updating files:  67% (7504/11051)Updating files:  68% (7515/11051)Updating files:  69% (7626/11051)Updating files:  70% (7736/11051)Updating files:  71% (7847/11051)Updating files:  72% (7957/11051)Updating files:  73% (8068/11051)Updating files:  74% (8178/11051)Updating files:  75% (8289/11051)Updating files:  76% (8399/11051)Updating files:  77% (8510/11051)Updating files:  78% (8620/11051)Updating files:  79% (8731/11051)Updating files:  80% (8841/11051)Updating files:  81% (8952/11051)Updating files:  82% (9062/11051)Updating files:  82% (9140/11051)Updating files:  83% (9173/11051)Updating files:  84% (9283/11051)Updating files:  85% (9394/11051)Updating files:  86% (9504/11051)Updating files:  87% (9615/11051)Updating files:  88% (9725/11051)Updating files:  89% (9836/11051)Updating files:  90% (9946/11051)Updating files:  91% (10057/11051)Updating files:  92% (10167/11051)Updating files:  93% (10278/11051)Updating files:  94% (10388/11051)Updating files:  95% (10499/11051)Updating files:  96% (10609/11051)Updating files:  97% (10720/11051)Updating files:  98% (10830/11051)Updating files:  98% (10834/11051)Updating files:  99% (10941/11051)Updating files: 100% (11051/11051)Updating files: 100% (11051/11051), done.
+HEAD is now at 74e4393 doc/APIchanges: add 9.1 cut line
+WORKTREE_EXIT_CODE=0
+
+========== TRANSFER VALIDATED SOURCE PATCH ==========
+ORIGINAL_PATCH_SHA256=701005b8b5ded5f0527a8ddd348107a696a84076d50d52d647e0a0b079a5b4c5
+ISOLATED_PATCH_SHA256=701005b8b5ded5f0527a8ddd348107a696a84076d50d52d647e0a0b079a5b4c5
+ISOLATED_TRACKED_STATUS= M libavfilter/vf_scale_d3d11.c
+
+========== STATIC CONFIGURE ==========
+STATIC_SOURCE=/home/DryoneFX/ffmpeg-n91-static-02
+STATIC_HEAD=74e4393595cf2b5857f0da925c4e0dd74ea306e5
+CONFIGURE_EXIT_CODE=0
+colorspace              nlmeans                 yuvtestsrc
+colorspectrum           noformat                zoneplate
+colortemperature        noise                   zoompan
+compand                 normalize
+compensationdelay       null
+
+Enabled bsfs:
+aac_adtstoasc           h264_mp4toannexb        pcm_rechunk
+apv_metadata            h264_redundant_pps      pgs_frame_merge
+av1_frame_merge         hapqa_extract           prores_metadata
+av1_frame_split         hevc_metadata           remove_extradata
+av1_metadata            hevc_mp4toannexb        setts
+chomp                   imx_dump_header         showinfo
+dca_core                jpegapp                 side_data
+dovi_rpu                lcevc_merge             smpte436m_to_eia608
+dovi_split              lcevc_metadata          text2movsub
+dts2pts                 media100_to_mjpegb      trace_headers
+dump_extradata          mjpeg2jpeg              trim
+dv_error_marker         mjpega_dump_header      truehd_core
+eac3_core               mov2textsub             vp9_metadata
+eia608_to_smpte436m     mpeg2_metadata          vp9_raw_reorder
+evc_frame_merge         mpeg4_unpack_bframes    vp9_superframe
+extract_extradata       noise                   vp9_superframe_split
+filter_units            null                    vvc_metadata
+h264_metadata           opus_metadata           vvc_mp4toannexb
+
+Enabled indevs:
+dshow                   lavfi
+gdigrab                 vfwcap
+
+Enabled outdevs:
+
+License: LGPL version 2.1 or later
+
+WARNING: libmfx is deprecated. Please run configure with --enable-libvpl to use libvpl instead.
+
+========== STATIC BUILD ==========
+MAKE_EXIT_CODE=0
+CC	fftools/ffmpeg_sched.o
+CC	fftools/graph/graphprint.o
+CC	fftools/sync_queue.o
+CC	fftools/thread_queue.o
+CC	fftools/textformat/avtextformat.o
+CC	fftools/textformat/tf_compact.o
+CC	fftools/textformat/tf_default.o
+CC	fftools/textformat/tf_flat.o
+CC	fftools/textformat/tf_ini.o
+CC	fftools/textformat/tf_json.o
+CC	fftools/textformat/tf_mermaid.o
+CC	fftools/textformat/tf_xml.o
+CC	fftools/textformat/tw_avio.o
+CC	fftools/textformat/tw_buffer.o
+CC	fftools/textformat/tw_stdout.o
+CC	fftools/resources/resman.o
+HOSTCC	ffbuild/bin2c_host.o
+CC	fftools/cmdutils.o
+CC	fftools/opt_common.o
+CC	fftools/ffmpeg.o
+WINDRES	fftools/fftoolsres.o
+GZIP	fftools/resources/graph.html.gz
+MINIFY	fftools/resources/graph.css.min
+AR	libavdevice/libavdevice.a
+AR	libavfilter/libavfilter.a
+AR	libavformat/libavformat.a
+AR	libavcodec/libavcodec.a
+AR	libswresample/libswresample.a
+X86ASM	libswscale/x86/ops_common.o
+X86ASM	libswscale/x86/ops_float.o
+X86ASM	libswscale/x86/ops_int.o
+HOSTLD	ffbuild/bin2c.exe
+GZIP	fftools/resources/graph.css.min.gz
+BIN2C	fftools/resources/graph.html.c
+BIN2C	fftools/resources/graph.css.c
+CC	fftools/resources/graph.html.o
+CC	fftools/resources/graph.css.o
+STRIP	libswscale/x86/ops_common.o
+STRIP	libswscale/x86/ops_int.o
+STRIP	libswscale/x86/ops_float.o
+AR	libswscale/libswscale.a
+STRIP	libavutil/x86/tx_float.o
+AR	libavutil/libavutil.a
+LDXX	ffmpeg_g.exe
+STRIP	ffmpeg.exe
+
+========== EXECUTABLE STARTUP ==========
+ffmpeg version n9.1 Copyright (c) 2000-2026 the FFmpeg developers
+built with gcc 16.2.0 (Rev7, Built by MSYS2 project)
+configuration: --prefix=/mingw64 --arch=x86_64 --target-os=mingw32 --cpu=generic --enable-static --disable-shared --disable-debug --disable-doc --disable-ffplay --disable-ffprobe --enable-libmfx --disable-d3d12va --enable-filter=ddagrab --enable-filter=scale_d3d11 --enable-filter=hwmap --enable-filter=vpp_qsv --enable-encoder=h264_qsv --enable-indev=lavfi --enable-muxer=mp4 --enable-muxer=flv --extra-ldflags='-static -static-libgcc -static-libstdc++'
+libavutil      61. 19.100 / 61. 19.100
+libavcodec     63. 24.100 / 63. 24.100
+libavformat    63. 16.100 / 63. 16.100
+libavdevice    63.  5.100 / 63.  5.100
+libavfilter    12.  8.100 / 12.  8.100
+libswscale     10.  5.100 / 10.  5.100
+libswresample   7.  6.100 /  7.  6.100
+
+Exiting with exit code 0
+VERSION_EXIT_CODE=0
+
+========== REQUIRED CAPABILITIES ==========
+REQUIRED_CAPABILITIES=PASS
+
+========== DLL IMPORT AUDIT ==========
+ADVAPI32.dll
+AVICAP32.dll
+CRYPT32.dll
+GDI32.dll
+KERNEL32.dll
+msvcrt.dll
+ncrypt.dll
+ole32.dll
+OLEAUT32.dll
+Secur32.dll
+SHELL32.dll
+SHLWAPI.dll
+USER32.dll
+WS2_32.dll
+TARGETED_MINGW_DLLS=NOT_IMPORTED
+	ntdll.dll => /c/Windows/SYSTEM32/ntdll.dll (0x7fff2b670000)
+	KERNEL32.DLL => /c/Windows/System32/KERNEL32.DLL (0x7fff2aa50000)
+	KERNELBASE.dll => /c/Windows/System32/KERNELBASE.dll (0x7fff28f90000)
+	ADVAPI32.dll => /c/Windows/System32/ADVAPI32.dll (0x7fff2a850000)
+	msvcrt.dll => /c/Windows/System32/msvcrt.dll (0x7fff29700000)
+	sechost.dll => /c/Windows/System32/sechost.dll (0x7fff29640000)
+	RPCRT4.dll => /c/Windows/System32/RPCRT4.dll (0x7fff2a910000)
+	bcrypt.dll => /c/Windows/System32/bcrypt.dll (0x7fff29340000)
+	CRYPT32.dll => /c/Windows/System32/CRYPT32.dll (0x7fff28db0000)
+	ucrtbase.dll => /c/Windows/System32/ucrtbase.dll (0x7fff29400000)
+	GDI32.dll => /c/Windows/System32/GDI32.dll (0x7fff2a440000)
+	win32u.dll => /c/Windows/System32/win32u.dll (0x7fff28f60000)
+	gdi32full.dll => /c/Windows/System32/gdi32full.dll (0x7fff28c90000)
+	msvcp_win.dll => /c/Windows/System32/msvcp_win.dll (0x7fff29500000)
+	USER32.dll => /c/Windows/System32/USER32.dll (0x7fff2b1b0000)
+	ole32.dll => /c/Windows/System32/ole32.dll (0x7fff2b360000)
+	combase.dll => /c/Windows/System32/combase.dll (0x7fff2a470000)
+	ncrypt.dll => /c/Windows/SYSTEM32/ncrypt.dll (0x7fff28640000)
+	OLEAUT32.dll => /c/Windows/System32/OLEAUT32.dll (0x7fff2a360000)
+	SHELL32.dll => /c/Windows/System32/SHELL32.dll (0x7fff29b20000)
+	Secur32.dll => /c/Windows/SYSTEM32/Secur32.dll (0x7fff19f80000)
+	SHLWAPI.dll => /c/Windows/System32/SHLWAPI.dll (0x7fff2afa0000)
+	WS2_32.dll => /c/Windows/System32/WS2_32.dll (0x7fff2a7d0000)
+	AVICAP32.dll => /c/Windows/SYSTEM32/AVICAP32.dll (0x7fff25830000)
+	MSVFW32.dll => /c/Windows/SYSTEM32/MSVFW32.dll (0x7fff256e0000)
+	WINMM.dll => /c/Windows/SYSTEM32/WINMM.dll (0x7fff1edd0000)
+	SSPICLI.DLL => /c/Windows/SYSTEM32/SSPICLI.DLL (0x7fff28af0000)
+	COMCTL32.dll => /c/Windows/WinSxS/amd64_microsoft.windows.common-controls_6595b64144ccf1df_5.82.19041.7291_none_792d678f2443dbb3/COMCTL32.dll (0x7fff12c70000)
+
+========== RESULT ==========
+STATIC_FFMPEG_BUILD=PASS
+CONFIGURE_EXIT_CODE=0
+MAKE_EXIT_CODE=0
+VERSION_EXIT_CODE=0
+TARGETED_MINGW_DLLS=NOT_IMPORTED
+STATIC_SOURCE=/home/DryoneFX/ffmpeg-n91-static-02
+LOG_DIRECTORY=/home/DryoneFX/ffmpeg-n91-final/STATIC_FFMPEG_BUILD_02
+Original source tree unchanged: /home/DryoneFX/ffmpeg-n91-final
+FINISHED=YES
