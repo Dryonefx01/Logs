@@ -1,0 +1,181 @@
+ffmpeg version n9.1 Copyright (c) 2000-2026 the FFmpeg developers
+built with gcc 16.2.0 (Rev7, Built by MSYS2 project)
+configuration: --prefix=/mingw64 --arch=x86_64 --target-os=mingw32 --cpu=generic --enable-static --disable-shared --disable-debug --disable-doc --disable-ffplay --disable-ffprobe --enable-libmfx --disable-d3d12va --enable-filter=ddagrab --enable-filter=scale_d3d11 --enable-filter=hwmap --enable-filter=vpp_qsv --enable-encoder=h264_qsv --enable-indev=lavfi --enable-muxer=mp4 --enable-muxer=flv --extra-ldflags='-static -static-libgcc -static-libstdc++'
+libavutil      61. 19.100 / 61. 19.100
+libavcodec     63. 24.100 / 63. 24.100
+libavformat    63. 16.100 / 63. 16.100
+libavdevice    63.  5.100 / 63.  5.100
+libavfilter    12.  8.100 / 12.  8.100
+libswscale     10.  5.100 / 10.  5.100
+libswresample   7.  6.100 /  7.  6.100
+
+Exiting with exit code 0
+[QSV @ 000000a306236ec0] Use Intel(R) Media SDK to create MFX session, API version is 1.35, the required implementation version is 1.3
+[QSV @ 000000a306236ec0] Initialize MFX session: implementation version is 1.11
+[out#0/matroska @ 000000a304929540] Adding streams from explicit maps...
+[out#0/matroska @ 000000a304929540] Creating output stream from an explicitly mapped complex filtergraph 0, output [v]
+[vost#0:0/h264_qsv @ 000000a30492d7c0] Created video stream from complex filtergraph 0:[format:default]
+Stream mapping:
+  format:default -> Stream #0:0 (h264_qsv)
+[vost#0:0/h264_qsv @ 000000a30492d7c0] Starting thread...
+[fc#0 @ 000000a304929fc0] Starting thread...
+Press [q] to stop, [?] for help
+[Parsed_ddagrab_0 @ 000000a30627d840] Using provided hw_device_ctx
+[Parsed_ddagrab_0 @ 000000a30627d840] Opened dxgi output 0 with dimensions 1366x768
+[Parsed_ddagrab_0 @ 000000a30627d840] Updated pointer shape texture
+[Parsed_ddagrab_0 @ 000000a30627d840] Probed 8 bit RGB frame format
+[Parsed_scale_d3d11_1 @ 000000a30627e0c0] D3D11 scale config: 1366x768 -> 1366x768
+[QSV @ 000000a30627b900] Use Intel(R) Media SDK to create MFX session, API version is 1.35, the required implementation version is 1.3
+[QSV @ 000000a30627b900] Initialize MFX session: implementation version is 1.11
+[Parsed_scale_d3d11_1 @ 000000a30627e0c0] Configuring D3D11 video processor: 1366x768 -> 1366x768
+[Parsed_scale_d3d11_1 @ 000000a30627e0c0] D3D11 processor capabilities: DeviceCaps=0x0000001C, nominal_range=supported
+[Parsed_scale_d3d11_1 @ 000000a30627e0c0] D3D11 video processor successfully configured
+[Parsed_scale_d3d11_1 @ 000000a30627e0c0] D3D11 output color: matrix=BT.709, range=full
+[vost#0:0/h264_qsv @ 000000a30492d7c0] [enc:h264_qsv @ 000000a306239800] Using input frames context (format qsv) with h264_qsv encoder.
+[h264_qsv @ 000000a306239900] Encoder: input is video memory surface
+[h264_qsv @ 000000a306239900] Use Intel(R) Media SDK to create MFX session, the required implementation version is 1.11
+[h264_qsv @ 000000a306239900] Using the constant quantization parameter (CQP) by default. Please use the global_quality option and other options for a quality-based mode or the b option and other options for a bitrate-based mode if the default is not the desired choice.
+[h264_qsv @ 000000a306239900] Using the constant quantization parameter (CQP) ratecontrol method
+[h264_qsv @ 000000a306239900] profile: avc main; level: 42
+[h264_qsv @ 000000a306239900] GopPicSize: 120; GopRefDist: 1; GopOptFlag: closed; IdrInterval: 0
+[h264_qsv @ 000000a306239900] TargetUsage: 7; RateControlMethod: CQP
+[h264_qsv @ 000000a306239900] QPI: 20; QPP: 26; QPB: 33
+[h264_qsv @ 000000a306239900] NumSlice: 1; NumRefFrame: 1
+[h264_qsv @ 000000a306239900] RateDistortionOpt: OFF
+[h264_qsv @ 000000a306239900] RecoveryPointSEI: unknown
+[h264_qsv @ 000000a306239900] VDENC: unknown
+[h264_qsv @ 000000a306239900] Entropy coding: CABAC; MaxDecFrameBuffering: 1
+[h264_qsv @ 000000a306239900] NalHrdConformance: OFF; SingleSeiNalUnit: ON; VuiVclHrdParameters: OFF VuiNalHrdParameters: OFF
+[h264_qsv @ 000000a306239900] FrameRateExtD: 1; FrameRateExtN: 60 
+[h264_qsv @ 000000a306239900] IntRefType: 0; IntRefCycleSize: 0; IntRefQPDelta: 0
+[h264_qsv @ 000000a306239900] MaxFrameSize: 396288; MaxSliceSize: 0
+[h264_qsv @ 000000a306239900] BitrateLimit: ON; MBBRC: OFF; ExtBRC: unknown
+[h264_qsv @ 000000a306239900] Trellis: auto
+[h264_qsv @ 000000a306239900] RepeatPPS: OFF; NumMbPerSlice: 0; LookAheadDS: unknown
+[h264_qsv @ 000000a306239900] AdaptiveI: unknown; AdaptiveB: unknown; BRefType:off
+[h264_qsv @ 000000a306239900] MinQPI: 0; MaxQPI: 0; MinQPP: 0; MaxQPP: 0; MinQPB: 0; MaxQPB: 0
+[h264_qsv @ 000000a306239900] DisableDeblockingIdc: 0 
+[h264_qsv @ 000000a306239900] SkipFrame: no_skip
+[h264_qsv @ 000000a306239900] PRefType: default
+[h264_qsv @ 000000a306239900] TransformSkip: unknown 
+[h264_qsv @ 000000a306239900] IntRefCycleDist: 0
+[h264_qsv @ 000000a306239900] LowDelayBRC: unknown
+[h264_qsv @ 000000a306239900] MaxFrameSizeI: 0; MaxFrameSizeP: 0
+[h264_qsv @ 000000a306239900] ScenarioInfo: 0
+Output #0, matroska, to 'C:\bin\STATIC_FFMPEG_NETBOOK_01.mkv':
+  Metadata:
+    encoder         : Lavf63.16.100
+  Stream #0:0: Video: h264, 1 reference frame (H264 / 0x34363248), nv12(pc, bt709/bt709/iec61966-2-1, progressive), 1366x768 [SAR 1:1 DAR 683:384], q=2-31, 60 fps, 1k tbn
+    Metadata:
+      encoder         : Lavc63.24.100 h264_qsv
+    Side data:
+      CPB properties: bitrate max/min/avg: 0/0/0 buffer size: 0 vbv_delay: N/A
+[out#0/matroska @ 000000a304929540] Starting thread...
+[Parsed_ddagrab_0 @ 000000a30627d840] Updated pointer shape texture
+    Last message repeated 1 times
+frame=   16 fps=0.0 q=26.0 size=       1KiB time=00:00:00.34 bitrate=  14.0kbits/s speed=0.683x elapsed=0:00:00.50    [Parsed_ddagrab_0 @ 000000a30627d840] Updated pointer shape texture
+    Last message repeated 1 times
+frame=   44 fps= 44 q=26.0 size=       1KiB time=00:00:00.85 bitrate=   5.6kbits/s speed=0.859x elapsed=0:00:01.00    frame=   71 fps= 47 q=26.0 size=       1KiB time=00:00:01.35 bitrate=   3.5kbits/s speed=0.905x elapsed=0:00:01.50    [Parsed_ddagrab_0 @ 000000a30627d840] Updated pointer shape texture
+    Last message repeated 1 times
+frame=   98 fps= 49 q=26.0 size=       1KiB time=00:00:01.89 bitrate=   2.5kbits/s speed=0.948x elapsed=0:00:02.00    frame=  121 fps= 48 q=20.0 size=       1KiB time=00:00:02.36 bitrate=   2.0kbits/s speed=0.946x elapsed=0:00:02.50    frame=  141 fps= 47 q=26.0 size=     192KiB time=00:00:02.82 bitrate= 557.1kbits/s speed=0.94x elapsed=0:00:03.00    [Parsed_ddagrab_0 @ 000000a30627d840] Updated pointer shape texture
+frame=  168 fps= 48 q=26.0 size=     192KiB time=00:00:03.35 bitrate= 468.8kbits/s speed=0.958x elapsed=0:00:03.50    [Parsed_ddagrab_0 @ 000000a30627d840] Updated pointer shape texture
+frame=  193 fps= 48 q=26.0 size=     192KiB time=00:00:03.86 bitrate= 407.7kbits/s speed=0.964x elapsed=0:00:04.00    frame=  219 fps= 49 q=26.0 size=     192KiB time=00:00:04.36 bitrate= 360.9kbits/s speed=0.968x elapsed=0:00:04.50    frame=  242 fps= 48 q=26.0 size=     256KiB time=00:00:04.85 bitrate= 431.7kbits/s speed=0.97x elapsed=0:00:05.00    frame=  265 fps= 48 q=26.0 size=     256KiB time=00:00:05.35 bitrate= 391.4kbits/s speed=0.973x elapsed=0:00:05.50    frame=  291 fps= 48 q=26.0 size=     256KiB time=00:00:05.87 bitrate= 357.0kbits/s speed=0.977x elapsed=0:00:06.00    frame=  315 fps= 48 q=26.0 size=     256KiB time=00:00:06.35 bitrate= 330.0kbits/s speed=0.976x elapsed=0:00:06.50    frame=  338 fps= 48 q=26.0 size=     256KiB time=00:00:06.87 bitrate= 305.1kbits/s speed=0.98x elapsed=0:00:07.01    frame=  359 fps= 48 q=26.0 size=     256KiB time=00:00:07.34 bitrate= 285.7kbits/s speed=0.977x elapsed=0:00:07.51    frame=  384 fps= 48 q=26.0 size=     512KiB time=00:00:07.85 bitrate= 533.8kbits/s speed=0.981x elapsed=0:00:08.01    frame=  407 fps= 48 q=26.0 size=     512KiB time=00:00:08.37 bitrate= 500.7kbits/s speed=0.984x elapsed=0:00:08.51    frame=  428 fps= 47 q=26.0 size=     512KiB time=00:00:08.85 bitrate= 473.5kbits/s speed=0.982x elapsed=0:00:09.01    frame=  453 fps= 48 q=26.0 size=     512KiB time=00:00:09.37 bitrate= 447.5kbits/s speed=0.985x elapsed=0:00:09.51    frame=  476 fps= 48 q=26.0 size=     512KiB time=00:00:09.87 bitrate= 424.7kbits/s speed=0.986x elapsed=0:00:10.01    frame=  496 fps= 47 q=26.0 size=     512KiB time=00:00:10.34 bitrate= 405.6kbits/s speed=0.983x elapsed=0:00:10.51    frame=  519 fps= 47 q=26.0 size=     512KiB time=00:00:10.87 bitrate= 385.7kbits/s speed=0.987x elapsed=0:00:11.01    frame=  542 fps= 47 q=26.0 size=     512KiB time=00:00:11.39 bitrate= 368.2kbits/s speed=0.989x elapsed=0:00:11.51    frame=  564 fps= 47 q=26.0 size=     512KiB time=00:00:11.87 bitrate= 353.2kbits/s speed=0.988x elapsed=0:00:12.02    frame=  589 fps= 47 q=26.0 size=     512KiB time=00:00:12.39 bitrate= 338.5kbits/s speed=0.99x elapsed=0:00:12.52    frame=  613 fps= 47 q=26.0 size=    1280KiB time=00:00:12.87 bitrate= 814.4kbits/s speed=0.989x elapsed=0:00:13.02    frame=  638 fps= 47 q=26.0 size=    1280KiB time=00:00:13.39 bitrate= 783.1kbits/s speed=0.99x elapsed=0:00:13.52    [Parsed_ddagrab_0 @ 000000a30627d840] Updated pointer shape texture
+    Last message repeated 1 times
+frame=  663 fps= 47 q=26.0 size=    1280KiB time=00:00:13.90 bitrate= 754.1kbits/s speed=0.992x elapsed=0:00:14.02    frame=  685 fps= 47 q=26.0 size=    1280KiB time=00:00:14.39 bitrate= 728.7kbits/s speed=0.991x elapsed=0:00:14.52    frame=  711 fps= 47 q=26.0 size=    1280KiB time=00:00:14.87 bitrate= 705.0kbits/s speed=0.99x elapsed=0:00:15.02    frame=  734 fps= 47 q=26.0 size=    2048KiB time=00:00:15.39 bitrate=1090.0kbits/s speed=0.991x elapsed=0:00:15.52    frame=  756 fps= 47 q=26.0 size=    2048KiB time=00:00:15.87 bitrate=1056.9kbits/s speed=0.991x elapsed=0:00:16.02    frame=  779 fps= 47 q=26.0 size=    2048KiB time=00:00:16.39 bitrate=1023.6kbits/s speed=0.992x elapsed=0:00:16.52    frame=  802 fps= 47 q=26.0 size=    2048KiB time=00:00:16.89 bitrate= 993.3kbits/s speed=0.992x elapsed=0:00:17.02    frame=  825 fps= 47 q=26.0 size=    2048KiB time=00:00:17.38 bitrate= 964.8kbits/s speed=0.992x elapsed=0:00:17.52    frame=  847 fps= 47 q=26.0 size=    2560KiB time=00:00:17.87 bitrate=1173.3kbits/s speed=0.991x elapsed=0:00:18.02    frame=  870 fps= 47 q=26.0 size=    2560KiB time=00:00:18.37 bitrate=1141.3kbits/s speed=0.992x elapsed=0:00:18.53    frame=  892 fps= 47 q=26.0 size=    2560KiB time=00:00:18.88 bitrate=1110.2kbits/s speed=0.993x elapsed=0:00:19.03    [Parsed_ddagrab_0 @ 000000a30627d840] Updated pointer shape texture
+frame=  918 fps= 47 q=26.0 size=    2560KiB time=00:00:19.38 bitrate=1081.6kbits/s speed=0.993x elapsed=0:00:19.53    [Parsed_ddagrab_0 @ 000000a30627d840] Updated pointer shape texture
+frame=  942 fps= 47 q=26.0 size=    2560KiB time=00:00:19.90 bitrate=1053.5kbits/s speed=0.994x elapsed=0:00:20.03    [Parsed_ddagrab_0 @ 000000a30627d840] Updated pointer shape texture
+frame=  966 fps= 47 q=26.0 size=    3072KiB time=00:00:20.38 bitrate=1234.3kbits/s speed=0.993x elapsed=0:00:20.53    [Parsed_ddagrab_0 @ 000000a30627d840] Updated pointer shape texture
+    Last message repeated 1 times
+frame=  991 fps= 47 q=26.0 size=    3072KiB time=00:00:20.87 bitrate=1205.6kbits/s speed=0.992x elapsed=0:00:21.03    [Parsed_ddagrab_0 @ 000000a30627d840] Updated pointer shape texture
+frame= 1014 fps= 47 q=26.0 size=    3072KiB time=00:00:21.40 bitrate=1175.6kbits/s speed=0.994x elapsed=0:00:21.53    frame= 1042 fps= 47 q=26.0 size=    3072KiB time=00:00:21.90 bitrate=1148.7kbits/s speed=0.994x elapsed=0:00:22.03    frame= 1069 fps= 47 q=26.0 size=    3072KiB time=00:00:22.40 bitrate=1123.2kbits/s speed=0.994x elapsed=0:00:22.53    frame= 1096 fps= 48 q=26.0 size=    4864KiB time=00:00:22.92 bitrate=1738.2kbits/s speed=0.995x elapsed=0:00:23.03    frame= 1122 fps= 48 q=26.0 size=    4864KiB time=00:00:23.40 bitrate=1702.4kbits/s speed=0.994x elapsed=0:00:23.53    frame= 1149 fps= 48 q=26.0 size=    4864KiB time=00:00:23.90 bitrate=1666.6kbits/s speed=0.994x elapsed=0:00:24.04    frame= 1175 fps= 48 q=26.0 size=    4864KiB time=00:00:24.40 bitrate=1632.6kbits/s speed=0.994x elapsed=0:00:24.54    frame= 1202 fps= 48 q=26.0 size=    7424KiB time=00:00:24.90 bitrate=2441.8kbits/s speed=0.995x elapsed=0:00:25.04    frame= 1228 fps= 48 q=26.0 size=    7424KiB time=00:00:25.40 bitrate=2393.8kbits/s speed=0.995x elapsed=0:00:25.54    frame= 1257 fps= 48 q=26.0 size=    7424KiB time=00:00:25.90 bitrate=2347.5kbits/s speed=0.995x elapsed=0:00:26.04    frame= 1282 fps= 48 q=26.0 size=    7424KiB time=00:00:26.38 bitrate=2304.6kbits/s speed=0.994x elapsed=0:00:26.54    frame= 1310 fps= 48 q=26.0 size=    7424KiB time=00:00:26.90 bitrate=2260.4kbits/s speed=0.995x elapsed=0:00:27.04    frame= 1339 fps= 49 q=26.0 size=    9984KiB time=00:00:27.43 bitrate=2980.7kbits/s speed=0.996x elapsed=0:00:27.54    frame= 1365 fps= 49 q=26.0 size=    9984KiB time=00:00:27.90 bitrate=2930.5kbits/s speed=0.995x elapsed=0:00:28.04    frame= 1393 fps= 49 q=26.0 size=    9984KiB time=00:00:28.42 bitrate=2877.6kbits/s speed=0.996x elapsed=0:00:28.54    frame= 1420 fps= 49 q=26.0 size=    9984KiB time=00:00:28.92 bitrate=2827.8kbits/s speed=0.996x elapsed=0:00:29.04    frame= 1446 fps= 49 q=26.0 size=   12544KiB time=00:00:29.42 bitrate=3492.6kbits/s speed=0.996x elapsed=0:00:29.54    [Parsed_ddagrab_0 @ 000000a30627d840] Updated pointer shape texture
+frame= 1474 fps= 49 q=26.0 size=   12544KiB time=00:00:29.93 bitrate=3432.2kbits/s speed=0.996x elapsed=0:00:30.05    [fc#0 @ 000000a304929fc0] Filtergraph returned EOF, finishing
+[fc#0 @ 000000a304929fc0] All consumers returned EOF
+[fc#0 @ 000000a304929fc0] Terminating thread with success
+[vost#0:0/h264_qsv @ 000000a30492d7c0] [enc:h264_qsv @ 000000a306239800] Encoder thread received EOF
+[vost#0:0/h264_qsv @ 000000a30492d7c0] Terminating thread with success
+[out#0/matroska @ 000000a304929540] All streams finished
+[out#0/matroska @ 000000a304929540] Terminating thread with success
+[AVIOContext @ 000000a30623a6c0] Statistics: 13481237 bytes written, 2 seeks, 53 writeouts
+[out#0/matroska @ 000000a304929540] Output file #0 (C:\bin\STATIC_FFMPEG_NETBOOK_01.mkv):
+[out#0/matroska @ 000000a304929540]   Output stream #0:0 (video): 1477 frames encoded; 1477 packets muxed (13467353 bytes); 
+[out#0/matroska @ 000000a304929540]   Total: 1477 packets (13467353 bytes) muxed
+[out#0/matroska @ 000000a304929540] video:13152KiB audio:0KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 0.098965%
+frame= 1477 fps= 49 q=26.0 Lsize=   13165KiB time=00:00:29.98 bitrate=3596.1kbits/s speed=0.996x elapsed=0:00:30.09    
+
+Exiting with exit code 0
+OUTPUT_BYTES=13480681
+[null @ 0000003e8ae69300] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 13 >= 13
+[null @ 0000003e8ae69300] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 24 >= 24
+[null @ 0000003e8ae69300] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 57 >= 57
+[null @ 0000003e8ae69300] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 61 >= 61
+[null @ 0000003e8ae69300] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 174 >= 174
+[null @ 0000003e8ae69300] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 184 >= 184
+[null @ 0000003e8ae69300] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 188 >= 188
+[null @ 0000003e8ae69300] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 224 >= 224
+[null @ 0000003e8ae69300] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 227 >= 227
+[null @ 0000003e8ae69300] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 244 >= 244
+[null @ 0000003e8ae69300] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 249 >= 249
+[null @ 0000003e8ae69300] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 308 >= 308
+[null @ 0000003e8ae69300] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 531 >= 531
+[null @ 0000003e8ae69300] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 552 >= 552
+[null @ 0000003e8ae69300] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 648 >= 648
+[null @ 0000003e8ae69300] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 690 >= 690
+[null @ 0000003e8ae69300] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 729 >= 729
+[null @ 0000003e8ae69300] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 744 >= 744
+[null @ 0000003e8ae69300] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 761 >= 761
+[null @ 0000003e8ae69300] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 774 >= 774
+[null @ 0000003e8ae69300] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 803 >= 803
+[null @ 0000003e8ae69300] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 817 >= 817
+[null @ 0000003e8ae69300] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 834 >= 834
+[null @ 0000003e8ae69300] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 837 >= 837
+[null @ 0000003e8ae69300] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 865 >= 865
+[null @ 0000003e8ae69300] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 923 >= 923
+[null @ 0000003e8ae69300] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 986 >= 986
+[null @ 0000003e8ae69300] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 989 >= 989
+[null @ 0000003e8ae69300] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 1016 >= 1016
+[null @ 0000003e8ae69300] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 1055 >= 1055
+[null @ 0000003e8ae69300] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 1080 >= 1080
+[null @ 0000003e8ae69300] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 1089 >= 1089
+[null @ 0000003e8ae69300] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 1097 >= 1097
+[null @ 0000003e8ae69300] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 1118 >= 1118
+[null @ 0000003e8ae69300] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 1159 >= 1159
+[null @ 0000003e8ae69300] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 1171 >= 1171
+[null @ 0000003e8ae69300] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 1173 >= 1173
+[null @ 0000003e8ae69300] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 1202 >= 1202
+[null @ 0000003e8ae69300] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 1204 >= 1204
+[null @ 0000003e8ae69300] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 1208 >= 1208
+[null @ 0000003e8ae69300] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 1226 >= 1226
+[null @ 0000003e8ae69300] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 1233 >= 1233
+[null @ 0000003e8ae69300] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 1237 >= 1237
+[null @ 0000003e8ae69300] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 1261 >= 1261
+[null @ 0000003e8ae69300] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 1291 >= 1291
+[null @ 0000003e8ae69300] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 1293 >= 1293
+[null @ 0000003e8ae69300] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 1306 >= 1306
+[null @ 0000003e8ae69300] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 1330 >= 1330
+[null @ 0000003e8ae69300] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 1340 >= 1340
+[null @ 0000003e8ae69300] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 1371 >= 1371
+[null @ 0000003e8ae69300] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 1392 >= 1392
+[null @ 0000003e8ae69300] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 1406 >= 1406
+[null @ 0000003e8ae69300] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 1453 >= 1453
+[null @ 0000003e8ae69300] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 1458 >= 1458
+[null @ 0000003e8ae69300] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 1527 >= 1527
+[null @ 0000003e8ae69300] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 1566 >= 1566
+[null @ 0000003e8ae69300] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 1568 >= 1568
+[null @ 0000003e8ae69300] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 1671 >= 1671
+[null @ 0000003e8ae69300] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 1673 >= 1673
+[null @ 0000003e8ae69300] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 1679 >= 1679
+[null @ 0000003e8ae69300] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 1681 >= 1681
+[null @ 0000003e8ae69300] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 1689 >= 1689
+[null @ 0000003e8ae69300] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 1729 >= 1729
+[null @ 0000003e8ae69300] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 1749 >= 1749
+[null @ 0000003e8ae69300] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 1754 >= 1754
+[null @ 0000003e8ae69300] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 1779 >= 1779
+[null @ 0000003e8ae69300] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 1789 >= 1789
+[null @ 0000003e8ae69300] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 1793 >= 1793
+
+========== FINAL RESULT ==========
+STARTUP_EXIT_CODE=0
+RECORD_EXIT_CODE=0
+DECODE_EXIT_CODE=0
+OUTPUT_BYTES=13480681
+OUTPUT_FILE=C:\bin\STATIC_FFMPEG_NETBOOK_01.mkv
