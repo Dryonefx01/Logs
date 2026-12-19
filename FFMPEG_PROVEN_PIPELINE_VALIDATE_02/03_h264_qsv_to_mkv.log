@@ -1,0 +1,81 @@
+[QSV @ 00000041db4875c0] Use Intel(R) Media SDK to create MFX session, API version is 1.35, the required implementation version is 1.3
+[QSV @ 00000041db4875c0] Initialize MFX session: implementation version is 1.11
+[out#0/matroska @ 00000041dcbc6a80] Adding streams from explicit maps...
+[out#0/matroska @ 00000041dcbc6a80] Creating output stream from an explicitly mapped complex filtergraph 0, output [v]
+[vost#0:0/h264_qsv @ 00000041dcbc9380] Created video stream from complex filtergraph 0:[format:default]
+Stream mapping:
+  format:default -> Stream #0:0 (h264_qsv)
+[vost#0:0/h264_qsv @ 00000041dcbc9380] Starting thread...
+[fc#0 @ 00000041db489fc0] Starting thread...
+Press [q] to stop, [?] for help
+[Parsed_ddagrab_0 @ 00000041dcc0c240] Using provided hw_device_ctx
+[Parsed_ddagrab_0 @ 00000041dcc0c240] Opened dxgi output 0 with dimensions 1366x768
+[Parsed_ddagrab_0 @ 00000041dcc0c240] Updated pointer shape texture
+[Parsed_ddagrab_0 @ 00000041dcc0c240] Probed 8 bit RGB frame format
+[Parsed_scale_d3d11_1 @ 00000041dcc0c340] D3D11 scale config: 1366x768 -> 1366x768
+[QSV @ 00000041dcc122c0] Use Intel(R) Media SDK to create MFX session, API version is 1.35, the required implementation version is 1.3
+[QSV @ 00000041dcc122c0] Initialize MFX session: implementation version is 1.11
+[Parsed_scale_d3d11_1 @ 00000041dcc0c340] Configuring D3D11 video processor: 1366x768 -> 1366x768
+[Parsed_scale_d3d11_1 @ 00000041dcc0c340] D3D11 processor capabilities: DeviceCaps=0x0000001C, nominal_range=supported
+[Parsed_scale_d3d11_1 @ 00000041dcc0c340] D3D11 video processor successfully configured
+[Parsed_scale_d3d11_1 @ 00000041dcc0c340] D3D11 output color: matrix=BT.709, range=full
+[vost#0:0/h264_qsv @ 00000041dcbc9380] [enc:h264_qsv @ 00000041dcbc9b00] Using input frames context (format qsv) with h264_qsv encoder.
+[h264_qsv @ 00000041dcbc9c00] Encoder: input is video memory surface
+[h264_qsv @ 00000041dcbc9c00] Use Intel(R) Media SDK to create MFX session, the required implementation version is 1.11
+[h264_qsv @ 00000041dcbc9c00] Using the constant quantization parameter (CQP) by default. Please use the global_quality option and other options for a quality-based mode or the b option and other options for a bitrate-based mode if the default is not the desired choice.
+[h264_qsv @ 00000041dcbc9c00] Using the constant quantization parameter (CQP) ratecontrol method
+[h264_qsv @ 00000041dcbc9c00] profile: avc main; level: 42
+[h264_qsv @ 00000041dcbc9c00] GopPicSize: 120; GopRefDist: 1; GopOptFlag: closed; IdrInterval: 0
+[h264_qsv @ 00000041dcbc9c00] TargetUsage: 7; RateControlMethod: CQP
+[h264_qsv @ 00000041dcbc9c00] QPI: 20; QPP: 26; QPB: 33
+[h264_qsv @ 00000041dcbc9c00] NumSlice: 1; NumRefFrame: 1
+[h264_qsv @ 00000041dcbc9c00] RateDistortionOpt: OFF
+[h264_qsv @ 00000041dcbc9c00] RecoveryPointSEI: unknown
+[h264_qsv @ 00000041dcbc9c00] VDENC: unknown
+[h264_qsv @ 00000041dcbc9c00] Entropy coding: CABAC; MaxDecFrameBuffering: 1
+[h264_qsv @ 00000041dcbc9c00] NalHrdConformance: OFF; SingleSeiNalUnit: ON; VuiVclHrdParameters: OFF VuiNalHrdParameters: OFF
+[h264_qsv @ 00000041dcbc9c00] FrameRateExtD: 1; FrameRateExtN: 60 
+[h264_qsv @ 00000041dcbc9c00] IntRefType: 0; IntRefCycleSize: 0; IntRefQPDelta: 0
+[h264_qsv @ 00000041dcbc9c00] MaxFrameSize: 396288; MaxSliceSize: 0
+[h264_qsv @ 00000041dcbc9c00] BitrateLimit: ON; MBBRC: OFF; ExtBRC: unknown
+[h264_qsv @ 00000041dcbc9c00] Trellis: auto
+[h264_qsv @ 00000041dcbc9c00] RepeatPPS: OFF; NumMbPerSlice: 0; LookAheadDS: unknown
+[h264_qsv @ 00000041dcbc9c00] AdaptiveI: unknown; AdaptiveB: unknown; BRefType:off
+[h264_qsv @ 00000041dcbc9c00] MinQPI: 0; MaxQPI: 0; MinQPP: 0; MaxQPP: 0; MinQPB: 0; MaxQPB: 0
+[h264_qsv @ 00000041dcbc9c00] DisableDeblockingIdc: 0 
+[h264_qsv @ 00000041dcbc9c00] SkipFrame: no_skip
+[h264_qsv @ 00000041dcbc9c00] PRefType: default
+[h264_qsv @ 00000041dcbc9c00] TransformSkip: unknown 
+[h264_qsv @ 00000041dcbc9c00] IntRefCycleDist: 0
+[h264_qsv @ 00000041dcbc9c00] LowDelayBRC: unknown
+[h264_qsv @ 00000041dcbc9c00] MaxFrameSizeI: 0; MaxFrameSizeP: 0
+[h264_qsv @ 00000041dcbc9c00] ScenarioInfo: 0
+Output #0, matroska, to 'C:\msys64\home\DryoneFX\ffmpeg-n91-final\FFMPEG_PROVEN_PIPELINE_VALIDATE_02\qsv_capture_validation.mkv':
+  Metadata:
+    encoder         : Lavf63.16.100
+  Stream #0:0: Video: h264, 1 reference frame (H264 / 0x34363248), nv12(pc, bt709/bt709/iec61966-2-1, progressive), 1366x768 [SAR 1:1 DAR 683:384], q=2-31, 60 fps, 1k tbn
+    Metadata:
+      encoder         : Lavc63.24.100 h264_qsv
+    Side data:
+      CPB properties: bitrate max/min/avg: 0/0/0 buffer size: 0 vbv_delay: N/A
+[out#0/matroska @ 00000041dcbc6a80] Starting thread...
+[Parsed_ddagrab_0 @ 00000041dcc0c240] Updated pointer shape texture
+    Last message repeated 1 times
+frame=   23 fps=0.0 q=26.0 size=       1KiB time=00:00:00.39 bitrate=  12.2kbits/s speed=0.788x elapsed=0:00:00.49    frame=   44 fps= 44 q=26.0 size=       1KiB time=00:00:00.86 bitrate=   5.6kbits/s speed=0.86x elapsed=0:00:01.00    frame=   59 fps= 39 q=26.0 size=       1KiB time=00:00:01.32 bitrate=   3.6kbits/s speed=0.884x elapsed=0:00:01.50    frame=   76 fps= 38 q=26.0 size=       1KiB time=00:00:01.82 bitrate=   2.6kbits/s speed=0.913x elapsed=0:00:02.00    frame=   93 fps= 37 q=26.0 size=       1KiB time=00:00:02.34 bitrate=   2.0kbits/s speed=0.936x elapsed=0:00:02.50    frame=  110 fps= 37 q=26.0 size=       1KiB time=00:00:02.82 bitrate=   1.7kbits/s speed=0.941x elapsed=0:00:03.00    frame=  138 fps= 39 q=26.0 size=     138KiB time=00:00:03.43 bitrate= 328.1kbits/s speed=0.98x elapsed=0:00:03.50    frame=  156 fps= 39 q=26.0 size=     138KiB time=00:00:03.91 bitrate= 287.9kbits/s speed=0.978x elapsed=0:00:04.00    [Parsed_ddagrab_0 @ 00000041dcc0c240] Updated pointer shape texture
+frame=  183 fps= 41 q=26.0 size=     138KiB time=00:00:04.43 bitrate= 254.2kbits/s speed=0.984x elapsed=0:00:04.50    [Parsed_ddagrab_0 @ 00000041dcc0c240] Updated pointer shape texture
+    Last message repeated 3 times
+frame=  213 fps= 43 q=26.0 size=     138KiB time=00:00:04.93 bitrate= 228.4kbits/s speed=0.986x elapsed=0:00:05.00    [fc#0 @ 00000041db489fc0] Filtergraph returned EOF, finishing
+[fc#0 @ 00000041db489fc0] All consumers returned EOF
+[vost#0:0/h264_qsv @ 00000041dcbc9380] [enc:h264_qsv @ 00000041dcbc9b00] Encoder thread received EOF
+[vost#0:0/h264_qsv @ 00000041dcbc9380] Terminating thread with success
+[out#0/matroska @ 00000041dcbc6a80] All streams finished
+[out#0/matroska @ 00000041dcbc6a80] Terminating thread with success
+[fc#0 @ 00000041db489fc0] Terminating thread with success
+[AVIOContext @ 00000041db48eb80] Statistics: 284436 bytes written, 2 seeks, 3 writeouts
+[out#0/matroska @ 00000041dcbc6a80] Output file #0 (C:\msys64\home\DryoneFX\ffmpeg-n91-final\FFMPEG_PROVEN_PIPELINE_VALIDATE_02\qsv_capture_validation.mkv):
+[out#0/matroska @ 00000041dcbc6a80]   Output stream #0:0 (video): 216 frames encoded; 216 packets muxed (281470 bytes); 
+[out#0/matroska @ 00000041dcbc6a80]   Total: 216 packets (281470 bytes) muxed
+[out#0/matroska @ 00000041dcbc6a80] video:275KiB audio:0KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 0.856219%
+frame=  216 fps= 43 q=26.0 Lsize=     277KiB time=00:00:04.98 bitrate= 455.6kbits/s speed=0.985x elapsed=0:00:05.06    
+
+Exiting with exit code 0

@@ -1,0 +1,9 @@
+FFmpeg n9.1 - proven DDAgrab to QSV pipeline validation
+Executable: C:\msys64\home\DryoneFX\ffmpeg-n91-final\ffmpeg.exe
+Filtergraph: ddagrab -> scale_d3d11 -> hwmap qsv -> h264_qsv
+
+TEST 1 hardware-frame mapping exit_code=0
+TEST 2 H.264 QSV encode exit_code=0
+TEST 3 H.264 QSV to MKV exit_code=0
+TEST 4 MKV decode exit_code=0
+MKV_output_bytes=283880

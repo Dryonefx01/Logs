@@ -1,0 +1,45 @@
+[QSV @ 0000006d5a4a7400] Use Intel(R) Media SDK to create MFX session, API version is 1.35, the required implementation version is 1.3
+[QSV @ 0000006d5a4a7400] Initialize MFX session: implementation version is 1.11
+[out#0/null @ 0000006d5bbe6ec0] Adding streams from explicit maps...
+[out#0/null @ 0000006d5bbe6ec0] Creating output stream from an explicitly mapped complex filtergraph 0, output [v]
+[vost#0:0/wrapped_avframe @ 0000006d5a4ab200] Created video stream from complex filtergraph 0:[format:default]
+Stream mapping:
+  format:default -> Stream #0:0 (wrapped_avframe)
+[vost#0:0/wrapped_avframe @ 0000006d5a4ab200] Starting thread...
+[fc#0 @ 0000006d5a4a9a00] Starting thread...
+Press [q] to stop, [?] for help
+[Parsed_ddagrab_0 @ 0000006d5a4aeec0] Using provided hw_device_ctx
+[Parsed_ddagrab_0 @ 0000006d5a4aeec0] Opened dxgi output 0 with dimensions 1366x768
+[Parsed_ddagrab_0 @ 0000006d5a4aeec0] Updated pointer shape texture
+[Parsed_ddagrab_0 @ 0000006d5a4aeec0] Probed 8 bit RGB frame format
+[Parsed_scale_d3d11_1 @ 0000006d5a4aeac0] D3D11 scale config: 1366x768 -> 1366x768
+[QSV @ 0000006d5bbeb340] Use Intel(R) Media SDK to create MFX session, API version is 1.35, the required implementation version is 1.3
+[QSV @ 0000006d5bbeb340] Initialize MFX session: implementation version is 1.11
+[Parsed_scale_d3d11_1 @ 0000006d5a4aeac0] Configuring D3D11 video processor: 1366x768 -> 1366x768
+[Parsed_scale_d3d11_1 @ 0000006d5a4aeac0] D3D11 processor capabilities: DeviceCaps=0x0000001C, nominal_range=supported
+[Parsed_scale_d3d11_1 @ 0000006d5a4aeac0] D3D11 video processor successfully configured
+[Parsed_scale_d3d11_1 @ 0000006d5a4aeac0] D3D11 output color: matrix=BT.709, range=full
+Output #0, null, to 'NUL':
+  Metadata:
+    encoder         : Lavf63.16.100
+  Stream #0:0: Video: wrapped_avframe, 1 reference frame, qsv(pc, bt709/bt709/iec61966-2-1, progressive), 1366x768 [SAR 1:1 DAR 683:384], q=2-31, 200 kb/s, 60 fps, 60 tbn
+    Metadata:
+      encoder         : Lavc63.24.100 wrapped_avframe
+[out#0/null @ 0000006d5bbe6ec0] Starting thread...
+frame=   16 fps=0.0 q=-0.0 size=N/A time=00:00:00.45 bitrate=N/A speed=0.899x elapsed=0:00:00.50    frame=   32 fps= 32 q=-0.0 size=N/A time=00:00:00.95 bitrate=N/A speed=0.949x elapsed=0:00:01.00    frame=   48 fps= 32 q=-0.0 size=N/A time=00:00:01.45 bitrate=N/A speed=0.965x elapsed=0:00:01.50    frame=   64 fps= 32 q=-0.0 size=N/A time=00:00:01.96 bitrate=N/A speed=0.982x elapsed=0:00:02.00    frame=   81 fps= 32 q=-0.0 size=N/A time=00:00:02.45 bitrate=N/A speed=0.979x elapsed=0:00:02.50    [null @ 0000006d5a4aa240] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 171 >= 171
+frame=  102 fps= 34 q=-0.0 size=N/A time=00:00:02.95 bitrate=N/A speed=0.982x elapsed=0:00:03.00    [fc#0 @ 0000006d5a4a9a00] Filtergraph returned EOF, finishing
+[fc#0 @ 0000006d5a4a9a00] All consumers returned EOF
+[vost#0:0/wrapped_avframe @ 0000006d5a4ab200] [enc:wrapped_avframe @ 0000006d5a4ac880] Encoder thread received EOF
+[vost#0:0/wrapped_avframe @ 0000006d5a4ab200] Terminating thread with success
+[out#0/null @ 0000006d5bbe6ec0] All streams finished
+[out#0/null @ 0000006d5bbe6ec0] Terminating thread with success
+[fc#0 @ 0000006d5a4a9a00] Terminating thread with success
+[out#0/null @ 0000006d5bbe6ec0] Output file #0 (NUL):
+[out#0/null @ 0000006d5bbe6ec0]   Output stream #0:0 (video): 105 frames encoded; 105 packets muxed (44520 bytes); 
+[out#0/null @ 0000006d5bbe6ec0]   Total: 105 packets (44520 bytes) muxed
+[out#0/null @ 0000006d5bbe6ec0] video:43KiB audio:0KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
+frame=  105 fps= 34 q=-0.0 Lsize=N/A time=00:00:03.00 bitrate=N/A speed=0.979x elapsed=0:00:03.06    
+bench: utime=0.109s stime=0.109s rtime=3.064s
+bench: maxrss=17700KiB
+
+Exiting with exit code 0

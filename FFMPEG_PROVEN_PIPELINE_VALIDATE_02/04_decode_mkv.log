@@ -1,0 +1,64 @@
+[h264 @ 000000350bdb9d40] Reinit context to 1376x768, pix_fmt: yuvj420p
+Input #0, matroska,webm, from 'C:\msys64\home\DryoneFX\ffmpeg-n91-final\FFMPEG_PROVEN_PIPELINE_VALIDATE_02\qsv_capture_validation.mkv':
+  Metadata:
+    ENCODER         : Lavf63.16.100
+  Duration: 00:00:05.00, start: 0.000000, bitrate: 454 kb/s
+  Stream #0:0: Video: h264 (Main), 1 reference frame, yuvj420p(pc, bt709/bt709/iec61966-2-1, progressive, left), 1366x768 [SAR 1:1 DAR 683:384], 60 fps, 60 tbr, 1k tbn
+    Metadata:
+      ENCODER         : Lavc63.24.100 h264_qsv
+      DURATION        : 00:00:05.002000000
+[out#0/null @ 000000350d4f6640] Adding streams from explicit maps...
+[vost#0:0/wrapped_avframe @ 000000350bdb9d40] Created video stream from input stream 0:0
+[vost#0:0/wrapped_avframe @ 000000350bdb9d40] Discarding stream metadata 'DURATION' because the stream is being re-encoded. Use '-keep_metadata DURATION' to keep it.
+Stream mapping:
+  Stream #0:0 -> #0:0 (h264 (native) -> wrapped_avframe (native))
+[vost#0:0/wrapped_avframe @ 000000350bdb9d40] Starting thread...
+[vf#0:0 @ 000000350d84a400] Starting thread...
+[vist#0:0/h264 @ 000000350d5b14c0] [dec:h264 @ 000000350dae07c0] Starting thread...
+[in#0/matroska,webm @ 000000350d4f7c00] Starting thread...
+Press [q] to stop, [?] for help
+[h264 @ 000000350d88ce40] Reinit context to 1376x768, pix_fmt: yuvj420p
+[graph -1 input from stream 0:0 @ 000000350d8ae880] w:1366 h:768 pixfmt:yuvj420p tb:1/1000 fr:60/1 sar:1/1 csp:bt709 range:pc alpha:unspecified chroma_loc:left
+Output #0, null, to 'NUL':
+  Metadata:
+    encoder         : Lavf63.16.100
+  Stream #0:0: Video: wrapped_avframe, 1 reference frame, yuvj420p(pc, bt709/bt709/iec61966-2-1, progressive, left), 1366x768 [SAR 1:1 DAR 683:384], q=2-31, 200 kb/s, 60 fps, 60 tbn
+    Metadata:
+      encoder         : Lavc63.24.100 wrapped_avframe
+[out#0/null @ 000000350d4f6640] Starting thread...
+[null @ 000000350d500000] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 4 >= 4
+[null @ 000000350d500000] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 10 >= 10
+[null @ 000000350d500000] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 19 >= 19
+[null @ 000000350d500000] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 21 >= 21
+[null @ 000000350d500000] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 32 >= 32
+    Last message repeated 1 times
+[null @ 000000350d500000] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 191 >= 191
+[null @ 000000350d500000] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 234 >= 234
+[null @ 000000350d500000] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 235 >= 235
+[null @ 000000350d500000] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 255 >= 255
+[null @ 000000350d500000] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 257 >= 257
+frame=  177 fps=0.0 q=-0.0 size=N/A time=00:00:03.98 bitrate=N/A speed=7.74x elapsed=0:00:00.51    [null @ 000000350d500000] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 261 >= 261
+[null @ 000000350d500000] Application provided invalid, non monotonically increasing dts to muxer in stream 0: 274 >= 274
+[in#0/matroska,webm @ 000000350d4f7c00] EOF while reading input
+[in#0/matroska,webm @ 000000350d4f7c00] Terminating thread with success
+[vist#0:0/h264 @ 000000350d5b14c0] [dec:h264 @ 000000350dae07c0] Decoder thread received EOF packet
+[vist#0:0/h264 @ 000000350d5b14c0] [dec:h264 @ 000000350dae07c0] Decoder returned EOF, finishing
+[vf#0:0 @ 000000350d84a400] Filtergraph returned EOF, finishing
+[vf#0:0 @ 000000350d84a400] All consumers returned EOF
+[vost#0:0/wrapped_avframe @ 000000350bdb9d40] [enc:wrapped_avframe @ 000000350bdb9f80] Encoder thread received EOF
+[vost#0:0/wrapped_avframe @ 000000350bdb9d40] Terminating thread with success
+[out#0/null @ 000000350d4f6640] All streams finished
+[out#0/null @ 000000350d4f6640] Terminating thread with success
+[vf#0:0 @ 000000350d84a400] Terminating thread with success
+[vist#0:0/h264 @ 000000350d5b14c0] [dec:h264 @ 000000350dae07c0] Terminating thread with success
+[out#0/null @ 000000350d4f6640] Output file #0 (NUL):
+[out#0/null @ 000000350d4f6640]   Output stream #0:0 (video): 216 frames encoded; 216 packets muxed (91584 bytes); 
+[out#0/null @ 000000350d4f6640]   Total: 216 packets (91584 bytes) muxed
+[out#0/null @ 000000350d4f6640] video:89KiB audio:0KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
+frame=  216 fps=0.0 q=-0.0 Lsize=N/A time=00:00:05.00 bitrate=N/A speed=7.45x elapsed=0:00:00.67    
+[in#0/matroska,webm @ 000000350d4f7c00] Input file #0 (C:\msys64\home\DryoneFX\ffmpeg-n91-final\FFMPEG_PROVEN_PIPELINE_VALIDATE_02\qsv_capture_validation.mkv):
+[in#0/matroska,webm @ 000000350d4f7c00]   Input stream #0:0 (video): 216 packets read (281686 bytes); 216 frames decoded; 0 decode errors; 
+[in#0/matroska,webm @ 000000350d4f7c00]   Total: 216 packets (281686 bytes) demuxed
+[AVIOContext @ 000000350bdb77c0] Statistics: 283880 bytes read, 0 seeks
+
+Exiting with exit code 0
