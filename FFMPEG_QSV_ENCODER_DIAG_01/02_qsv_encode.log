@@ -1,0 +1,43 @@
+[QSV @ 0000006cd2d77c00] Use Intel(R) Media SDK to create MFX session, API version is 1.35, the required implementation version is 1.3
+[QSV @ 0000006cd2d77c00] Initialize MFX session: implementation version is 1.11
+[Parsed_testsrc2_0 @ 0000006cd2d7c400] size:1366x768 rate:60/1 duration:-1.000000 sar:1/1
+Input #0, lavfi, from 'testsrc2=size=1366x768:rate=60':
+  Duration: N/A, start: 0.000000, bitrate: N/A
+  Stream #0:0: Video: wrapped_avframe, 1 reference frame, yuv420p, 1366x768 [SAR 1:1 DAR 683:384], 60 fps, 60 tbr, 60 tbn
+[out#0/matroska @ 0000006cd44b6880] No explicit maps, mapping streams automatically...
+[vost#0:0/h264_qsv @ 0000006cd453f640] Created video stream from input stream 0:0
+Stream mapping:
+  Stream #0:0 -> #0:0 (wrapped_avframe (native) -> h264 (h264_qsv))
+[vost#0:0/h264_qsv @ 0000006cd453f640] Starting thread...
+[vf#0:0 @ 0000006cd4542880] Starting thread...
+[vist#0:0/wrapped_avframe @ 0000006cd453ecc0] [dec:wrapped_avframe @ 0000006cd453e340] Starting thread...
+[in#0/lavfi @ 0000006cd2d7b3c0] Starting thread...
+Press [q] to stop, [?] for help
+[graph -1 input from stream 0:0 @ 0000006cd458e880] w:1366 h:768 pixfmt:yuv420p tb:1/60 fr:60/1 sar:1/1 csp:unknown range:unknown alpha:unspecified chroma_loc:unspecified
+[auto_scale_0 @ 0000006cd4592040] w:iw h:ih flags:'' interl:0
+[Parsed_format_0 @ 0000006cd2d77740] auto-inserting filter 'auto_scale_0' between the filter 'graph -1 input from stream 0:0' and the filter 'Parsed_format_0'
+[auto_scale_0 @ 0000006cd4592040] w:1366 h:768 fmt:yuv420p csp:unknown range:unknown sar:1/1 -> w:1366 h:768 fmt:nv12 csp:unknown range:tv sar:1/1 flags:0x00000004
+[auto_scale_0 @ 0000006cd4592040] [framesync @ 0000006cd4592150] Selected 1/60 time base
+[auto_scale_0 @ 0000006cd4592040] [framesync @ 0000006cd4592150] Sync level 1
+[AVHWFramesContext @ 0000006cd458b940] Could not create the texture (80070057)
+[Parsed_hwupload_1 @ 0000006cd44b8a00] Failed to configure output pad on Parsed_hwupload_1
+[vf#0:0 @ 0000006cd4542880] Error reinitializing filters!
+[vf#0:0 @ 0000006cd4542880] Task finished with error: Unknown error occurred
+[vf#0:0 @ 0000006cd4542880] Terminating thread with error: Unknown error occurred
+[vost#0:0/h264_qsv @ 0000006cd453f640] [enc:h264_qsv @ 0000006cd4540040] Encoder thread received EOF
+[vost#0:0/h264_qsv @ 0000006cd453f640] [enc:h264_qsv @ 0000006cd4540040] Could not open encoder before EOF
+[vost#0:0/h264_qsv @ 0000006cd453f640] Task finished with error: Invalid argument
+[vost#0:0/h264_qsv @ 0000006cd453f640] Terminating thread with error: Invalid argument
+[vist#0:0/wrapped_avframe @ 0000006cd453ecc0] [dec:wrapped_avframe @ 0000006cd453e340] Decoder thread received EOF packet
+[in#0/lavfi @ 0000006cd2d7b3c0] Terminating thread with success
+[vist#0:0/wrapped_avframe @ 0000006cd453ecc0] [dec:wrapped_avframe @ 0000006cd453e340] Decoder returned EOF, finishing
+[vist#0:0/wrapped_avframe @ 0000006cd453ecc0] [dec:wrapped_avframe @ 0000006cd453e340] Terminating thread with success
+[out#0/matroska @ 0000006cd44b6880] Nothing was written into output file, because at least one of its streams received no packets.
+frame=    0 fps=0.0 q=0.0 Lsize=       0KiB time=N/A bitrate=N/A speed=N/A elapsed=0:00:00.00    
+[AVIOContext @ 0000006cd4589180] Statistics: 0 bytes written, 0 seeks, 0 writeouts
+[in#0/lavfi @ 0000006cd2d7b3c0] Input file #0 (testsrc2=size=1366x768:rate=60):
+[in#0/lavfi @ 0000006cd2d7b3c0]   Input stream #0:0 (video): 2 packets read (848 bytes); 1 frames decoded; 0 decode errors; 
+[in#0/lavfi @ 0000006cd2d7b3c0]   Total: 2 packets (848 bytes) demuxed
+Conversion failed!
+
+Exiting with exit code -1313558101

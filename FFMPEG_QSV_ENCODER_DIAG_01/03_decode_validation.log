@@ -1,0 +1,8 @@
+[in#0 @ 000000f4fc137000] Format matroska,webm detected only with low score of 1, misdetection possible!
+[in#0 @ 000000f4fc137000] EBML header parsing failed
+[AVIOContext @ 000000f4fc137b00] Statistics: 0 bytes read, 0 seeks
+[in#0 @ 000000f4fd6e7b00] Error opening input: Invalid data found when processing input
+Error opening input file C:\msys64\home\DryoneFX\ffmpeg-n91-final\FFMPEG_QSV_ENCODER_DIAG_01\qsv_encoder_validation.mkv.
+Error opening input files: Invalid data found when processing input
+
+Exiting with exit code -1094995529

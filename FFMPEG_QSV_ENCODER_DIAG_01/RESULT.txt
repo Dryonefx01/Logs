@@ -1,0 +1,8 @@
+FFmpeg QSV encoder diagnostic
+Executable: C:\msys64\home\DryoneFX\ffmpeg-n91-final\ffmpeg.exe
+
+TEST 1 exit_code=0
+TEST 2 exit_code=-1313558101
+TEST 3 exit_code=-1094995529
+
+Output file size bytes=0

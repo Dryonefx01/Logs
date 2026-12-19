@@ -1,0 +1,46 @@
+[QSV @ 00000011fbcd7180] Use Intel(R) Media SDK to create MFX session, API version is 1.35, the required implementation version is 1.3
+[QSV @ 00000011fbcd7180] Initialize MFX session: implementation version is 1.11
+[Parsed_testsrc2_0 @ 00000011fbcdb600] size:1366x768 rate:60/1 duration:-1.000000 sar:1/1
+Input #0, lavfi, from 'testsrc2=size=1366x768:rate=60':
+  Duration: N/A, start: 0.000000, bitrate: N/A
+  Stream #0:0: Video: wrapped_avframe, 1 reference frame, yuv420p, 1366x768 [SAR 1:1 DAR 683:384], 60 fps, 60 tbr, 60 tbn
+[out#0/null @ 00000011fbd16340] No explicit maps, mapping streams automatically...
+[vost#0:0/wrapped_avframe @ 00000011fbd9e0c0] Created video stream from input stream 0:0
+There are 2 hardware devices. device qs of type qsv is picked for filters by default. Set hardware device explicitly with the filter_hw_device option if device qs is not usable for filters.
+Stream mapping:
+  Stream #0:0 -> #0:0 (wrapped_avframe (native) -> wrapped_avframe (native))
+[vost#0:0/wrapped_avframe @ 00000011fbd9e0c0] Starting thread...
+[vf#0:0 @ 00000011fbd9f8c0] Starting thread...
+[vist#0:0/wrapped_avframe @ 00000011fbcde4c0] [dec:wrapped_avframe @ 00000011fbd9c440] Starting thread...
+[in#0/lavfi @ 00000011fbcd7ac0] Starting thread...
+Press [q] to stop, [?] for help
+There are 2 hardware devices. device qs of type qsv is picked for filters by default. Set hardware device explicitly with the filter_hw_device option if device qs is not usable for filters.
+[graph -1 input from stream 0:0 @ 00000011fbdef4c0] w:1366 h:768 pixfmt:yuv420p tb:1/60 fr:60/1 sar:1/1 csp:unknown range:unknown alpha:unspecified chroma_loc:unspecified
+[graph -1 input from stream 0:0 @ 00000011fbdef4c0] video frame properties congruent with link at pts_time: 0
+Output #0, null, to 'pipe:':
+  Metadata:
+    encoder         : Lavf63.16.100
+  Stream #0:0: Video: wrapped_avframe, 1 reference frame, yuv420p(progressive), 1366x768 [SAR 1:1 DAR 683:384], q=2-31, 200 kb/s, 60 fps, 60 tbn
+    Metadata:
+      encoder         : Lavc63.24.100 wrapped_avframe
+[out#0/null @ 00000011fbd16340] Starting thread...
+[vost#0:0/wrapped_avframe @ 00000011fbd9e0c0] [enc:wrapped_avframe @ 00000011fbd9eec0] Encoder thread received EOF
+[vost#0:0/wrapped_avframe @ 00000011fbd9e0c0] Terminating thread with success
+[out#0/null @ 00000011fbd16340] All streams finished
+[out#0/null @ 00000011fbd16340] Terminating thread with success
+[in#0/lavfi @ 00000011fbcd7ac0] Terminating thread with success
+[vist#0:0/wrapped_avframe @ 00000011fbcde4c0] [dec:wrapped_avframe @ 00000011fbd9c440] Decoder thread received EOF packet
+[vist#0:0/wrapped_avframe @ 00000011fbcde4c0] [dec:wrapped_avframe @ 00000011fbd9c440] Decoder returned EOF, finishing
+[vf#0:0 @ 00000011fbd9f8c0] All consumers returned EOF
+[vist#0:0/wrapped_avframe @ 00000011fbcde4c0] [dec:wrapped_avframe @ 00000011fbd9c440] Terminating thread with success
+[vf#0:0 @ 00000011fbd9f8c0] Terminating thread with success
+[out#0/null @ 00000011fbd16340] Output file #0 (pipe:):
+[out#0/null @ 00000011fbd16340]   Output stream #0:0 (video): 1 frames encoded; 1 packets muxed (424 bytes); 
+[out#0/null @ 00000011fbd16340]   Total: 1 packets (424 bytes) muxed
+[out#0/null @ 00000011fbd16340] video:0KiB audio:0KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
+frame=    1 fps=0.0 q=-0.0 Lsize=N/A time=00:00:00.01 bitrate=N/A speed=2.52x elapsed=0:00:00.00    
+[in#0/lavfi @ 00000011fbcd7ac0] Input file #0 (testsrc2=size=1366x768:rate=60):
+[in#0/lavfi @ 00000011fbcd7ac0]   Input stream #0:0 (video): 2 packets read (848 bytes); 1 frames decoded; 0 decode errors; 
+[in#0/lavfi @ 00000011fbcd7ac0]   Total: 2 packets (848 bytes) demuxed
+
+Exiting with exit code 0
