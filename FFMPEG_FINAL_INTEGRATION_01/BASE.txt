@@ -1,0 +1,22 @@
+Proyecto base: /home/DryoneFX/ffmpeg-n91
+HEAD base: 74e4393595cf2b5857f0da925c4e0dd74ea306e5
+
+Estado original (se conserva sin modificar):
+ M libavfilter/vf_scale_d3d11.c
+ M libavfilter/vsrc_ddagrab.c
+?? Appending
+?? Disabled
+?? Disabling
+?? Generating
+?? Importing
+?? Locally
+?? Updating
+?? libavfilter/vf_scale_d3d11.c.bak
+?? libavfilter/vf_scale_d3d11.c.before_caps_probe.bak
+?? libavfilter/vf_scale_d3d11.c.before_colorspace.bak
+?? libavfilter/vf_scale_d3d11.c.before_colorspace_edit.bak
+?? libavfilter/vf_scale_d3d11.c.before_individual_pool_fourcc.bak
+?? libavfilter/vsrc_ddagrab.c.before_dxgi_diagnostics.bak
+?? libavfilter/vsrc_ddagrab.c.before_dxgi_diagnostics_v2.bak
+Fuente scale_d3d11: /home/DryoneFX/ffmpeg-n91/libavfilter/vf_scale_d3d11.c
+Fuente ddagrab diagnóstica: /home/DryoneFX/ffmpeg-n91/libavfilter/vsrc_ddagrab.c

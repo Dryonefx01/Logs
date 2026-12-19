@@ -1,0 +1,2 @@
+ libavfilter/vf_scale_d3d11.c | 77 ++++++++++++++++++++++++++++++++++++++++++--
+ 1 file changed, 74 insertions(+), 3 deletions(-)
