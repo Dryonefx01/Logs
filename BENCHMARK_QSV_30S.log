@@ -1,0 +1,77 @@
+[QSV @ 0000006844517980] Use Intel(R) Media SDK to create MFX session, API version is 1.35, the required implementation version is 1.3
+[QSV @ 0000006844517980] Initialize MFX session: implementation version is 1.11
+[out#0/matroska @ 0000006845c56ec0] Adding streams from explicit maps...
+[out#0/matroska @ 0000006845c56ec0] Creating output stream from an explicitly mapped complex filtergraph 0, output [v]
+[vost#0:0/h264_qsv @ 0000006845c59300] Created video stream from complex filtergraph 0:[format:default]
+Stream mapping:
+  format:default -> Stream #0:0 (h264_qsv)
+[vost#0:0/h264_qsv @ 0000006845c59300] Starting thread...
+[fc#0 @ 0000006844519fc0] Starting thread...
+Press [q] to stop, [?] for help
+[Parsed_ddagrab_0 @ 0000006845c9d740] Using provided hw_device_ctx
+[Parsed_ddagrab_0 @ 0000006845c9d740] Opened dxgi output 0 with dimensions 1366x768
+[Parsed_ddagrab_0 @ 0000006845c9d740] Updated pointer shape texture
+[Parsed_ddagrab_0 @ 0000006845c9d740] Probed 8 bit RGB frame format
+[Parsed_scale_d3d11_1 @ 0000006845c9dfc0] D3D11 scale config: 1366x768 -> 1366x768
+[QSV @ 0000006845ca0700] Use Intel(R) Media SDK to create MFX session, API version is 1.35, the required implementation version is 1.3
+[QSV @ 0000006845ca0700] Initialize MFX session: implementation version is 1.11
+[Parsed_scale_d3d11_1 @ 0000006845c9dfc0] Configuring D3D11 video processor: 1366x768 -> 1366x768
+[Parsed_scale_d3d11_1 @ 0000006845c9dfc0] D3D11 processor capabilities: DeviceCaps=0x0000001C, nominal_range=supported
+[Parsed_scale_d3d11_1 @ 0000006845c9dfc0] D3D11 video processor successfully configured
+[Parsed_scale_d3d11_1 @ 0000006845c9dfc0] D3D11 output color: matrix=BT.709, range=full
+[vost#0:0/h264_qsv @ 0000006845c59300] [enc:h264_qsv @ 0000006845c59a80] Using input frames context (format qsv) with h264_qsv encoder.
+[h264_qsv @ 0000006845c59b40] Encoder: input is video memory surface
+[h264_qsv @ 0000006845c59b40] Use Intel(R) Media SDK to create MFX session, the required implementation version is 1.11
+[h264_qsv @ 0000006845c59b40] Using the constant quantization parameter (CQP) by default. Please use the global_quality option and other options for a quality-based mode or the b option and other options for a bitrate-based mode if the default is not the desired choice.
+[h264_qsv @ 0000006845c59b40] Using the constant quantization parameter (CQP) ratecontrol method
+[h264_qsv @ 0000006845c59b40] profile: avc main; level: 42
+[h264_qsv @ 0000006845c59b40] GopPicSize: 120; GopRefDist: 1; GopOptFlag: closed; IdrInterval: 0
+[h264_qsv @ 0000006845c59b40] TargetUsage: 7; RateControlMethod: CQP
+[h264_qsv @ 0000006845c59b40] QPI: 20; QPP: 26; QPB: 33
+[h264_qsv @ 0000006845c59b40] NumSlice: 1; NumRefFrame: 1
+[h264_qsv @ 0000006845c59b40] RateDistortionOpt: OFF
+[h264_qsv @ 0000006845c59b40] RecoveryPointSEI: unknown
+[h264_qsv @ 0000006845c59b40] VDENC: unknown
+[h264_qsv @ 0000006845c59b40] Entropy coding: CABAC; MaxDecFrameBuffering: 1
+[h264_qsv @ 0000006845c59b40] NalHrdConformance: OFF; SingleSeiNalUnit: ON; VuiVclHrdParameters: OFF VuiNalHrdParameters: OFF
+[h264_qsv @ 0000006845c59b40] FrameRateExtD: 1; FrameRateExtN: 60 
+[h264_qsv @ 0000006845c59b40] IntRefType: 0; IntRefCycleSize: 0; IntRefQPDelta: 0
+[h264_qsv @ 0000006845c59b40] MaxFrameSize: 396288; MaxSliceSize: 0
+[h264_qsv @ 0000006845c59b40] BitrateLimit: ON; MBBRC: OFF; ExtBRC: unknown
+[h264_qsv @ 0000006845c59b40] Trellis: auto
+[h264_qsv @ 0000006845c59b40] RepeatPPS: OFF; NumMbPerSlice: 0; LookAheadDS: unknown
+[h264_qsv @ 0000006845c59b40] AdaptiveI: unknown; AdaptiveB: unknown; BRefType:off
+[h264_qsv @ 0000006845c59b40] MinQPI: 0; MaxQPI: 0; MinQPP: 0; MaxQPP: 0; MinQPB: 0; MaxQPB: 0
+[h264_qsv @ 0000006845c59b40] DisableDeblockingIdc: 0 
+[h264_qsv @ 0000006845c59b40] SkipFrame: no_skip
+[h264_qsv @ 0000006845c59b40] PRefType: default
+[h264_qsv @ 0000006845c59b40] TransformSkip: unknown 
+[h264_qsv @ 0000006845c59b40] IntRefCycleDist: 0
+[h264_qsv @ 0000006845c59b40] LowDelayBRC: unknown
+[h264_qsv @ 0000006845c59b40] MaxFrameSizeI: 0; MaxFrameSizeP: 0
+[h264_qsv @ 0000006845c59b40] ScenarioInfo: 0
+Output #0, matroska, to 'C:\msys64\home\DryoneFX\ffmpeg-n91-final\BENCHMARK_QSV_30S.mkv':
+  Metadata:
+    encoder         : Lavf63.16.100
+  Stream #0:0: Video: h264, 1 reference frame (H264 / 0x34363248), nv12(pc, bt709/bt709/iec61966-2-1, progressive), 1366x768 [SAR 1:1 DAR 683:384], q=2-31, 60 fps, 1k tbn
+    Metadata:
+      encoder         : Lavc63.24.100 h264_qsv
+    Side data:
+      CPB properties: bitrate max/min/avg: 0/0/0 buffer size: 0 vbv_delay: N/A
+[out#0/matroska @ 0000006845c56ec0] Starting thread...
+[Parsed_ddagrab_0 @ 0000006845c9d740] Updated pointer shape texture
+frame=   17 fps=0.0 q=26.0 size=       1KiB time=00:00:00.39 bitrate=  12.3kbits/s speed=0.781x elapsed=0:00:00.50    frame=   43 fps= 43 q=26.0 size=       1KiB time=00:00:00.85 bitrate=   5.6kbits/s speed=0.858x elapsed=0:00:01.00    frame=   67 fps= 45 q=26.0 size=       1KiB time=00:00:01.37 bitrate=   3.5kbits/s speed=0.918x elapsed=0:00:01.50    frame=   94 fps= 47 q=26.0 size=       1KiB time=00:00:01.87 bitrate=   2.6kbits/s speed=0.936x elapsed=0:00:02.00    frame=  122 fps= 49 q=26.0 size=     768KiB time=00:00:02.39 bitrate=2631.8kbits/s speed=0.955x elapsed=0:00:02.50    frame=  151 fps= 50 q=26.0 size=     768KiB time=00:00:02.89 bitrate=2175.8kbits/s speed=0.962x elapsed=0:00:03.00    frame=  178 fps= 51 q=26.0 size=     768KiB time=00:00:03.37 bitrate=1863.6kbits/s speed=0.963x elapsed=0:00:03.50    frame=  208 fps= 52 q=26.0 size=     768KiB time=00:00:03.89 bitrate=1616.6kbits/s speed=0.972x elapsed=0:00:04.00    frame=  233 fps= 52 q=26.0 size=     768KiB time=00:00:04.37 bitrate=1438.7kbits/s speed=0.97x elapsed=0:00:04.50    frame=  262 fps= 52 q=26.0 size=    1536KiB time=00:00:04.89 bitrate=2572.4kbits/s speed=0.977x elapsed=0:00:05.00    frame=  290 fps= 53 q=26.0 size=    1536KiB time=00:00:05.39 bitrate=2334.4kbits/s speed=0.978x elapsed=0:00:05.51    frame=  320 fps= 53 q=26.0 size=    1536KiB time=00:00:05.90 bitrate=2129.8kbits/s speed=0.983x elapsed=0:00:06.01    frame=  348 fps= 53 q=26.0 size=    1536KiB time=00:00:06.40 bitrate=1963.7kbits/s speed=0.984x elapsed=0:00:06.51    frame=  374 fps= 53 q=26.0 size=    2304KiB time=00:00:06.85 bitrate=2751.4kbits/s speed=0.978x elapsed=0:00:07.01    frame=  402 fps= 54 q=26.0 size=    2304KiB time=00:00:07.39 bitrate=2554.0kbits/s speed=0.984x elapsed=0:00:07.51    frame=  427 fps= 53 q=26.0 size=    2304KiB time=00:00:07.87 bitrate=2396.8kbits/s speed=0.983x elapsed=0:00:08.01    frame=  458 fps= 54 q=26.0 size=    2304KiB time=00:00:08.40 bitrate=2245.1kbits/s speed=0.987x elapsed=0:00:08.51    frame=  486 fps= 54 q=26.0 size=    3328KiB time=00:00:08.89 bitrate=3065.8kbits/s speed=0.986x elapsed=0:00:09.01    frame=  513 fps= 54 q=26.0 size=    3328KiB time=00:00:09.39 bitrate=2902.9kbits/s speed=0.987x elapsed=0:00:09.51    frame=  542 fps= 54 q=26.0 size=    3328KiB time=00:00:09.89 bitrate=2756.2kbits/s speed=0.988x elapsed=0:00:10.01    frame=  569 fps= 54 q=26.0 size=    3328KiB time=00:00:10.39 bitrate=2623.8kbits/s speed=0.988x elapsed=0:00:10.51    frame=  597 fps= 54 q=26.0 size=    3328KiB time=00:00:10.89 bitrate=2502.3kbits/s speed=0.989x elapsed=0:00:11.01    frame=  627 fps= 54 q=26.0 size=    4096KiB time=00:00:11.40 bitrate=2941.4kbits/s speed=0.99x elapsed=0:00:11.51    frame=  652 fps= 54 q=26.0 size=    4096KiB time=00:00:11.89 bitrate=2821.7kbits/s speed=0.989x elapsed=0:00:12.01    frame=  678 fps= 54 q=26.0 size=    4096KiB time=00:00:12.39 bitrate=2708.2kbits/s speed=0.99x elapsed=0:00:12.52    frame=  706 fps= 54 q=26.0 size=    4096KiB time=00:00:12.90 bitrate=2599.5kbits/s speed=0.991x elapsed=0:00:13.02    frame=  732 fps= 54 q=26.0 size=    5120KiB time=00:00:13.38 bitrate=3132.4kbits/s speed=0.99x elapsed=0:00:13.52    frame=  759 fps= 54 q=26.0 size=    5120KiB time=00:00:13.89 bitrate=3019.5kbits/s speed=0.991x elapsed=0:00:14.02    frame=  786 fps= 54 q=26.0 size=    5120KiB time=00:00:14.37 bitrate=2917.7kbits/s speed=0.99x elapsed=0:00:14.52    frame=  813 fps= 54 q=26.0 size=    5120KiB time=00:00:14.90 bitrate=2813.9kbits/s speed=0.992x elapsed=0:00:15.02    frame=  839 fps= 54 q=26.0 size=    5120KiB time=00:00:15.39 bitrate=2724.5kbits/s speed=0.991x elapsed=0:00:15.52    frame=  867 fps= 54 q=26.0 size=    5888KiB time=00:00:15.90 bitrate=3032.1kbits/s speed=0.993x elapsed=0:00:16.02    frame=  892 fps= 54 q=26.0 size=    5888KiB time=00:00:16.39 bitrate=2942.8kbits/s speed=0.992x elapsed=0:00:16.52    frame=  921 fps= 54 q=26.0 size=    5888KiB time=00:00:16.90 bitrate=2852.9kbits/s speed=0.993x elapsed=0:00:17.02    frame=  950 fps= 54 q=26.0 size=    5888KiB time=00:00:17.40 bitrate=2770.7kbits/s speed=0.993x elapsed=0:00:17.52    frame=  978 fps= 54 q=26.0 size=    6400KiB time=00:00:17.90 bitrate=2927.9kbits/s speed=0.993x elapsed=0:00:18.03    frame= 1006 fps= 54 q=26.0 size=    6400KiB time=00:00:18.40 bitrate=2848.3kbits/s speed=0.993x elapsed=0:00:18.53    frame= 1034 fps= 54 q=26.0 size=    6400KiB time=00:00:18.92 bitrate=2770.5kbits/s speed=0.994x elapsed=0:00:19.03    frame= 1061 fps= 54 q=26.0 size=    6400KiB time=00:00:19.40 bitrate=2701.6kbits/s speed=0.994x elapsed=0:00:19.53    frame= 1090 fps= 54 q=26.0 size=    6912KiB time=00:00:19.90 bitrate=2844.4kbits/s speed=0.994x elapsed=0:00:20.03    frame= 1116 fps= 54 q=26.0 size=    6912KiB time=00:00:20.40 bitrate=2774.9kbits/s speed=0.994x elapsed=0:00:20.53    frame= 1142 fps= 54 q=26.0 size=    6912KiB time=00:00:20.89 bitrate=2710.0kbits/s speed=0.993x elapsed=0:00:21.03    frame= 1169 fps= 54 q=26.0 size=    6912KiB time=00:00:21.40 bitrate=2644.8kbits/s speed=0.994x elapsed=0:00:21.53    frame= 1195 fps= 54 q=26.0 size=    6912KiB time=00:00:21.89 bitrate=2586.4kbits/s speed=0.993x elapsed=0:00:22.03    frame= 1223 fps= 54 q=26.0 size=    7680KiB time=00:00:22.40 bitrate=2807.7kbits/s speed=0.994x elapsed=0:00:22.53    frame= 1252 fps= 54 q=26.0 size=    7680KiB time=00:00:22.92 bitrate=2744.5kbits/s speed=0.995x elapsed=0:00:23.03    frame= 1279 fps= 54 q=26.0 size=    7680KiB time=00:00:23.40 bitrate=2687.9kbits/s speed=0.994x elapsed=0:00:23.53    frame= 1306 fps= 54 q=26.0 size=    7680KiB time=00:00:23.90 bitrate=2631.6kbits/s speed=0.995x elapsed=0:00:24.03    frame= 1332 fps= 54 q=26.0 size=    8192KiB time=00:00:24.42 bitrate=2747.9kbits/s speed=0.995x elapsed=0:00:24.54    frame= 1360 fps= 54 q=26.0 size=    8192KiB time=00:00:24.90 bitrate=2694.2kbits/s speed=0.995x elapsed=0:00:25.04    frame= 1386 fps= 54 q=26.0 size=    8192KiB time=00:00:25.40 bitrate=2641.5kbits/s speed=0.995x elapsed=0:00:25.54    frame= 1413 fps= 54 q=26.0 size=    8192KiB time=00:00:25.90 bitrate=2590.3kbits/s speed=0.995x elapsed=0:00:26.04    frame= 1444 fps= 54 q=26.0 size=    8704KiB time=00:00:26.43 bitrate=2696.8kbits/s speed=0.996x elapsed=0:00:26.54    frame= 1468 fps= 54 q=26.0 size=    8704KiB time=00:00:26.90 bitrate=2650.1kbits/s speed=0.995x elapsed=0:00:27.04    frame= 1495 fps= 54 q=26.0 size=    8704KiB time=00:00:27.40 bitrate=2601.7kbits/s speed=0.995x elapsed=0:00:27.54    frame= 1523 fps= 54 q=26.0 size=    8704KiB time=00:00:27.92 bitrate=2553.6kbits/s speed=0.996x elapsed=0:00:28.04    frame= 1552 fps= 54 q=26.0 size=    8704KiB time=00:00:28.43 bitrate=2507.2kbits/s speed=0.996x elapsed=0:00:28.54    frame= 1578 fps= 54 q=26.0 size=    8960KiB time=00:00:28.90 bitrate=2539.1kbits/s speed=0.995x elapsed=0:00:29.04    frame= 1607 fps= 54 q=26.0 size=    8960KiB time=00:00:29.42 bitrate=2494.5kbits/s speed=0.996x elapsed=0:00:29.54    frame= 1634 fps= 54 q=26.0 size=    8960KiB time=00:00:29.92 bitrate=2453.1kbits/s speed=0.996x elapsed=0:00:30.05    [fc#0 @ 0000006844519fc0] Filtergraph returned EOF, finishing
+[fc#0 @ 0000006844519fc0] All consumers returned EOF
+[fc#0 @ 0000006844519fc0] Terminating thread with success
+[vost#0:0/h264_qsv @ 0000006845c59300] [enc:h264_qsv @ 0000006845c59a80] Encoder thread received EOF
+[vost#0:0/h264_qsv @ 0000006845c59300] Terminating thread with success
+[out#0/matroska @ 0000006845c56ec0] All streams finished
+[out#0/matroska @ 0000006845c56ec0] Terminating thread with success
+[AVIOContext @ 0000006845c9ae40] Statistics: 9837157 bytes written, 2 seeks, 39 writeouts
+[out#0/matroska @ 0000006845c56ec0] Output file #0 (C:\msys64\home\DryoneFX\ffmpeg-n91-final\BENCHMARK_QSV_30S.mkv):
+[out#0/matroska @ 0000006845c56ec0]   Output stream #0:0 (video): 1638 frames encoded; 1638 packets muxed (9822334 bytes); 
+[out#0/matroska @ 0000006845c56ec0]   Total: 1638 packets (9822334 bytes) muxed
+[out#0/matroska @ 0000006845c56ec0] video:9592KiB audio:0KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 0.145251%
+frame= 1638 fps= 54 q=26.0 Lsize=    9606KiB time=00:00:29.99 bitrate=2623.5kbits/s speed=0.996x elapsed=0:00:30.10    
+
+Exiting with exit code 0
