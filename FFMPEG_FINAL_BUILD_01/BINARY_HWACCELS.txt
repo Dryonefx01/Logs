@@ -1,0 +1,5 @@
+Hardware acceleration methods:
+dxva2
+qsv
+d3d11va
+

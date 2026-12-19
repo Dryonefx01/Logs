@@ -1,0 +1,24 @@
+
+  configuration:
+    --prefix=/mingw64
+    --arch=x86_64
+    --target-os=mingw32
+    --cpu=generic
+    --enable-static
+    --disable-shared
+    --disable-debug
+    --disable-doc
+    --disable-ffplay
+    --disable-ffprobe
+    --enable-libmfx
+    --disable-d3d12va
+    --enable-filter=ddagrab
+    --enable-filter=scale_d3d11
+    --enable-filter=hwmap
+    --enable-filter=vpp_qsv
+    --enable-encoder=h264_qsv
+    --enable-indev=lavfi
+    --enable-muxer=mp4
+    --enable-muxer=flv
+
+Exiting with exit code 0

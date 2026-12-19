@@ -1,0 +1,19 @@
+FFmpeg final build completed.
+make_exit_code=0
+binary=/home/DryoneFX/ffmpeg-n91-final/ffmpeg.exe
+
+Capability checks:
+ .. hwmap             V->V       Map hardware frames
+ .. scale_d3d11       V->V       Scale video using Direct3D11
+ .. ddagrab           |->V       Grab Windows Desktop images using Desktop Duplication API
+ V..... h264_qsv             H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10 (Intel Quick Sync Video acceleration) (codec h264)
+qsv
+d3d11va
+
+scale_d3d11 options:
+   matrix            <int>        ..FV....... Output YCbCr matrix (from 0 to 1) (default bt709)
+     bt601           0            ..FV....... BT.601 matrix
+     bt709           1            ..FV....... BT.709 matrix
+   range             <int>        ..FV....... Output YCbCr nominal range (from 0 to 1) (default full)
+     limited         0            ..FV....... Limited range (16-235)
+     full            1            ..FV....... Full range (0-255)
