@@ -1,0 +1,186 @@
+FFmpeg source/build audit
+Generated: 2026-12-19T00:36:23-03:00
+Root: /home/DryoneFX/ffmpeg-n91
+Output: /c/bin/FFMPEG_SOURCE_AUDIT_01
+
+=== GIT HEAD ===
+74e4393595cf2b5857f0da925c4e0dd74ea306e5
+
+=== GIT STATUS ===
+ M libavfilter/vf_scale_d3d11.c
+ M libavfilter/vsrc_ddagrab.c
+?? Appending
+?? Disabled
+?? Disabling
+?? Generating
+?? Importing
+?? Locally
+?? Updating
+?? libavfilter/vf_scale_d3d11.c.bak
+?? libavfilter/vf_scale_d3d11.c.before_caps_probe.bak
+?? libavfilter/vf_scale_d3d11.c.before_colorspace.bak
+?? libavfilter/vf_scale_d3d11.c.before_colorspace_edit.bak
+?? libavfilter/vf_scale_d3d11.c.before_individual_pool_fourcc.bak
+?? libavfilter/vsrc_ddagrab.c.before_dxgi_diagnostics.bak
+?? libavfilter/vsrc_ddagrab.c.before_dxgi_diagnostics_v2.bak
+
+=== SOURCE DIFF (tracked modifications) ===
+diff --git a/libavfilter/vf_scale_d3d11.c b/libavfilter/vf_scale_d3d11.c
+index 1203111..7696e90 100644
+--- a/libavfilter/vf_scale_d3d11.c
++++ b/libavfilter/vf_scale_d3d11.c
+@@ -38,6 +38,8 @@ typedef struct ScaleD3D11Context {
+     char *w_expr;
+     char *h_expr;
+     enum AVPixelFormat format;
++    int matrix;
++    int range;
+ 
+     ///< D3D11 objects
+     ID3D11Device *device;
+@@ -58,6 +60,16 @@ typedef struct ScaleD3D11Context {
+     DXGI_FORMAT input_format;
+     DXGI_FORMAT output_format;
+ } ScaleD3D11Context;
++enum {
++    SCALE_D3D11_MATRIX_BT601 = 0,
++    SCALE_D3D11_MATRIX_BT709,
++};
++
++enum {
++    SCALE_D3D11_RANGE_LIMITED = 0,
++    SCALE_D3D11_RANGE_FULL,
++};
++
+ 
+ static av_cold int scale_d3d11_init(AVFilterContext *ctx) {
+     ///< all real work is done in config_props and filter_frame
+@@ -134,6 +146,26 @@ static int scale_d3d11_configure_processor(ScaleD3D11Context *s, AVFilterContext
+         return AVERROR_EXTERNAL;
+     }
+ 
++    /* Query the D3D11 video processor capabilities. */
++    {
++        D3D11_VIDEO_PROCESSOR_CAPS caps = { 0 };
++
++        hr = s->enumerator->lpVtbl->GetVideoProcessorCaps(
++            s->enumerator, &caps);
++
++        if (FAILED(hr)) {
++            av_log(ctx, AV_LOG_WARNING,
++                   "Could not query D3D11 processor capabilities: HRESULT 0x%lX\n",
++                   hr);
++        } else {
++            av_log(ctx, AV_LOG_VERBOSE,
++                   "D3D11 processor capabilities: DeviceCaps=0x%08X, nominal_range=%s\n",
++                   (unsigned int)caps.DeviceCaps,
++                   (caps.DeviceCaps & 0x10) ?
++                   "supported" : "not reported");
++        }
++    }
++
+     ///< Create the video processor
+     hr = s->videoDevice->lpVtbl->CreateVideoProcessor(s->videoDevice, s->enumerator, 0, &s->processor);
+     if (FAILED(hr)) {
+@@ -142,6 +174,10 @@ static int scale_d3d11_configure_processor(ScaleD3D11Context *s, AVFilterContext
+     }
+ 
+     av_log(ctx, AV_LOG_VERBOSE, "D3D11 video processor successfully configured\n");
++    av_log(ctx, AV_LOG_VERBOSE, "D3D11 output color: matrix=%s, range=%s\n",
++           s->matrix == SCALE_D3D11_MATRIX_BT709 ? "BT.709" : "BT.601",
++           s->range == SCALE_D3D11_RANGE_FULL ? "full" : "limited");
++
+     return 0;
+ }
+ 
+@@ -155,6 +191,8 @@ static int scale_d3d11_filter_frame(AVFilterLink *inlink, AVFrame *in)
+     AVFrame *out = NULL;
+     int ret = 0;
+     HRESULT hr;
++    D3D11_VIDEO_PROCESSOR_COLOR_SPACE input_color_space = { 0 };
++    D3D11_VIDEO_PROCESSOR_COLOR_SPACE output_color_space = { 0 };
+ 
+     ///< Validate input frame
+     if (!in) {
+@@ -223,7 +261,7 @@ static int scale_d3d11_filter_frame(AVFilterLink *inlink, AVFrame *in)
+     int subIdx = (int)(intptr_t)in->data[1];
+ 
+     D3D11_VIDEO_PROCESSOR_INPUT_VIEW_DESC inputViewDesc = {
+-        .FourCC = s->input_format,
++        .FourCC = 0,
+         .ViewDimension = D3D11_VPIV_DIMENSION_TEXTURE2D,
+         .Texture2D.ArraySlice = subIdx
+     };
+@@ -266,6 +304,26 @@ static int scale_d3d11_filter_frame(AVFilterLink *inlink, AVFrame *in)
+         goto fail;
+     }
+ 
++    /* DDAgrab delivers RGB desktop frames in full range. */
++    input_color_space.Usage = 1;
++    input_color_space.RGB_Range = in->color_range == AVCOL_RANGE_MPEG;
++
++    /* Configure the requested YCbCr output matrix and nominal range. */
++    output_color_space.Usage = 1;
++    output_color_space.YCbCr_Matrix =
++        s->matrix == SCALE_D3D11_MATRIX_BT709;
++
++    output_color_space.Nominal_Range =
++        s->range == SCALE_D3D11_RANGE_FULL ?
++        D3D11_VIDEO_PROCESSOR_NOMINAL_RANGE_0_255 :
++        D3D11_VIDEO_PROCESSOR_NOMINAL_RANGE_16_235;
++
++    videoContext->lpVtbl->VideoProcessorSetStreamColorSpace(
++        videoContext, s->processor, 0, &input_color_space);
++
++    videoContext->lpVtbl->VideoProcessorSetOutputColorSpace(
++        videoContext, s->processor, &output_color_space);
++
+     ///< Process the frame
+     hr = videoContext->lpVtbl->VideoProcessorBlt(videoContext, s->processor, s->outputView, 0, 1, &stream);
+     if (FAILED(hr)) {
+@@ -281,6 +339,12 @@ static int scale_d3d11_filter_frame(AVFilterLink *inlink, AVFrame *in)
+         goto fail;
+     }
+ 
++    out->colorspace = s->matrix == SCALE_D3D11_MATRIX_BT709 ?
++        AVCOL_SPC_BT709 : AVCOL_SPC_SMPTE170M;
++
++    out->color_range = s->range == SCALE_D3D11_RANGE_FULL ?
++        AVCOL_RANGE_JPEG : AVCOL_RANGE_MPEG;
++
+     out->data[0] = (uint8_t *)output_texture;
+     out->data[1] = (uint8_t *)(intptr_t)0;
+     out->width = s->width;
+@@ -373,14 +437,14 @@ static int scale_d3d11_config_props(AVFilterLink *outlink)
+     frames_ctx->sw_format = s->format;
+     frames_ctx->width = s->width;
+     frames_ctx->height = s->height;
+-    frames_ctx->initial_pool_size = 10;
++    frames_ctx->initial_pool_size = 0;
+ 
+     if (ctx->extra_hw_frames > 0)
+         frames_ctx->initial_pool_size += ctx->extra_hw_frames;
+ 
+     AVD3D11VAFramesContext *frames_hwctx = frames_ctx->hwctx;
+     frames_hwctx->MiscFlags = 0;
+-    frames_hwctx->BindFlags = D3D11_BIND_RENDER_TARGET | D3D11_BIND_VIDEO_ENCODER;
++    frames_hwctx->BindFlags = D3D11_BIND_RENDER_TARGET;
+ 
+     ret = av_hwframe_ctx_init(s->hw_frames_ctx_out);
+     if (ret < 0) {
+@@ -436,6 +500,13 @@ static const AVOption scale_d3d11_options[] = {
+     { "width",  "Output video width",  OFFSET(w_expr), AV_OPT_TYPE_STRING, {.str = "iw"}, .flags = FLAGS },
+     { "height", "Output video height", OFFSET(h_expr), AV_OPT_TYPE_STRING, {.str = "ih"}, .flags = FLAGS },
+     { "format", "Output video pixel format", OFFSET(format), AV_OPT_TYPE_PIXEL_FMT, { .i64 = AV_PIX_FMT_NONE }, INT_MIN, INT_MAX, .flags=FLAGS },
++    { "matrix", "Output YCbCr matrix", OFFSET(matrix), AV_OPT_TYPE_INT, { .i64 = SCALE_D3D11_MATRIX_BT709 }, SCALE_D3D11_MATRIX_BT601, SCALE_D3D11_MATRIX_BT709, .flags = FLAGS, .unit = "matrix" },
++    { "bt601", "BT.601 matrix", 0, AV_OPT_TYPE_CONST, { .i64 = SCALE_D3D11_MATRIX_BT601 }, INT_MIN, INT_MAX, FLAGS, .unit = "matrix" },
++    { "bt709", "BT.709 matrix", 0, AV_OPT_TYPE_CONST, { .i64 = SCALE_D3D11_MATRIX_BT709 }, INT_MIN, INT_MAX, FLAGS, .unit = "matrix" },
++    { "range", "Output YCbCr nominal range", OFFSET(range), AV_OPT_TYPE_INT, { .i64 = SCALE_D3D11_RANGE_FULL }, SCALE_D3D11_RANGE_LIMITED, SCALE_D3D11_RANGE_FULL, .flags = FLAGS, .unit = "range" },
++    { "limited", "Limited range (16-235)", 0, AV_OPT_TYPE_CONST, { .i64 = SCALE_D3D11_RANGE_LIMITED }, INT_MIN, INT_MAX, FLAGS, .unit = "range" },
++    { "full", "Full range (0-255)", 0, AV_OPT_TYPE_CONST, { .i64 = SCALE_D3D11_RANGE_FULL }, INT_MIN, INT_MAX, FLAGS, .unit = "range" },
++
+     { NULL }
+ };
+ 
+
+=== STAGED SOURCE DIFF ===

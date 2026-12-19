@@ -1,0 +1,82 @@
+diff --git a/libavfilter/vf_scale_d3d11.c b/libavfilter/vf_scale_d3d11.c
+--- a/libavfilter/vf_scale_d3d11.c
++++ b/libavfilter/vf_scale_d3d11.c
+@@ -33,4 +33,6 @@ typedef struct ScaleD3D11Context {
+     char *w_expr;
+     char *h_expr;
+     enum AVPixelFormat format;
++    int matrix;
++    int range;
+ 
+@@ -54,3 +56,13 @@ typedef struct ScaleD3D11Context {
+     DXGI_FORMAT output_format;
+ } ScaleD3D11Context;
++
++enum {
++    SCALE_D3D11_MATRIX_BT601 = 0,
++    SCALE_D3D11_MATRIX_BT709,
++};
++
++enum {
++    SCALE_D3D11_RANGE_LIMITED = 0,
++    SCALE_D3D11_RANGE_FULL,
++};
+ 
+@@ -129,3 +139,7 @@ static int scale_d3d11_configure_processor(ScaleD3D11Context *s, AVFilterContext *ctx) {
+     av_log(ctx, AV_LOG_VERBOSE, "D3D11 video processor successfully configured\n");
++    av_log(ctx, AV_LOG_VERBOSE, "D3D11 output color: matrix=%s, range=%s\n",
++           s->matrix == SCALE_D3D11_MATRIX_BT709 ? "BT.709" : "BT.601",
++           s->range == SCALE_D3D11_RANGE_FULL ? "full" : "limited");
+     return 0;
+ }
+@@ -140,4 +154,6 @@ static int scale_d3d11_filter_frame(AVFilterLink *inlink, AVFrame *in)
+     AVFrame *out = NULL;
+     int ret = 0;
+     HRESULT hr;
++    D3D11_VIDEO_PROCESSOR_COLOR_SPACE input_color_space = { 0 };
++    D3D11_VIDEO_PROCESSOR_COLOR_SPACE output_color_space = { 0 };
+ 
+@@ -239,6 +255,18 @@ static int scale_d3d11_filter_frame(AVFilterLink *inlink, AVFrame *in)
+         ret = AVERROR_EXTERNAL;
+         goto fail;
+     }
++
++    /* DDAgrab delivers RGB desktop frames in full range. Respect the input
++     * frame metadata, then explicitly select the YCbCr matrix and range. */
++    input_color_space.Usage = 1;
++    input_color_space.RGB_Range = in->color_range == AVCOL_RANGE_MPEG;
++    output_color_space.Usage = 1;
++    output_color_space.YCbCr_Matrix = s->matrix == SCALE_D3D11_MATRIX_BT709;
++    output_color_space.Nominal_Range = s->range == SCALE_D3D11_RANGE_FULL ?
++        D3D11_VIDEO_PROCESSOR_NOMINAL_RANGE_0_255 :
++        D3D11_VIDEO_PROCESSOR_NOMINAL_RANGE_16_235;
++
++    videoContext->lpVtbl->VideoProcessorSetStreamColorSpace(
++        videoContext, s->processor, 0, &input_color_space);
++    videoContext->lpVtbl->VideoProcessorSetOutputColorSpace(
++        videoContext, s->processor, &output_color_space);
++
+     ///< Process the frame
+@@ -256,6 +284,12 @@ static int scale_d3d11_filter_frame(AVFilterLink *inlink, AVFrame *in)
+         av_log(ctx, AV_LOG_ERROR, "Failed to copy frame properties\n");
+         goto fail;
+     }
++
++    out->colorspace = s->matrix == SCALE_D3D11_MATRIX_BT709 ?
++        AVCOL_SPC_BT709 : AVCOL_SPC_SMPTE170M;
++    out->color_range = s->range == SCALE_D3D11_RANGE_FULL ?
++        AVCOL_RANGE_JPEG : AVCOL_RANGE_MPEG;
++
+     out->data[0] = (uint8_t *)output_texture;
+@@ -398,4 +432,10 @@ static const AVOption scale_d3d11_options[] = {
+     { "width",  "Output video width",  OFFSET(w_expr), AV_OPT_TYPE_STRING, {.str = "iw"}, .flags = FLAGS },
+     { "height", "Output video height", OFFSET(h_expr), AV_OPT_TYPE_STRING, {.str = "ih"}, .flags = FLAGS },
+     { "format", "Output video pixel format", OFFSET(format), AV_OPT_TYPE_PIXEL_FMT, { .i64 = AV_PIX_FMT_NONE }, INT_MIN, INT_MAX, .flags=FLAGS },
++    { "matrix", "Output YCbCr matrix", OFFSET(matrix), AV_OPT_TYPE_INT, { .i64 = SCALE_D3D11_MATRIX_BT709 }, SCALE_D3D11_MATRIX_BT601, SCALE_D3D11_MATRIX_BT709, .flags = FLAGS, .unit = "matrix" },
++    { "bt601", "BT.601 matrix", 0, AV_OPT_TYPE_CONST, { .i64 = SCALE_D3D11_MATRIX_BT601 }, INT_MIN, INT_MAX, FLAGS, .unit = "matrix" },
++    { "bt709", "BT.709 matrix", 0, AV_OPT_TYPE_CONST, { .i64 = SCALE_D3D11_MATRIX_BT709 }, INT_MIN, INT_MAX, FLAGS, .unit = "matrix" },
++    { "range", "Output YCbCr nominal range", OFFSET(range), AV_OPT_TYPE_INT, { .i64 = SCALE_D3D11_RANGE_FULL }, SCALE_D3D11_RANGE_LIMITED, SCALE_D3D11_RANGE_FULL, .flags = FLAGS, .unit = "range" },
++    { "limited", "Limited range (16-235)", 0, AV_OPT_TYPE_CONST, { .i64 = SCALE_D3D11_RANGE_LIMITED }, INT_MIN, INT_MAX, FLAGS, .unit = "range" },
++    { "full", "Full range (0-255)", 0, AV_OPT_TYPE_CONST, { .i64 = SCALE_D3D11_RANGE_FULL }, INT_MIN, INT_MAX, FLAGS, .unit = "range" },
+     { NULL }
+ };

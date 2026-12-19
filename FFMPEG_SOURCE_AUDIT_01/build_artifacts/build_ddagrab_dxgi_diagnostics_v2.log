@@ -1,0 +1,4 @@
+CC	libavfilter/vsrc_ddagrab.o
+AR	libavfilter/libavfilter.a
+LDXX	ffmpeg_g.exe
+STRIP	ffmpeg.exe

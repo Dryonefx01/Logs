@@ -1,0 +1,4 @@
+CC	libavfilter/vf_scale_d3d11.o
+AR	libavfilter/libavfilter.a
+LDXX	ffmpeg_g.exe
+STRIP	ffmpeg.exe

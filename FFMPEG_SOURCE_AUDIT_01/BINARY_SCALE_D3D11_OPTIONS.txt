@@ -1,0 +1,19 @@
+Filter scale_d3d11
+  Scale video using Direct3D11
+    Inputs:
+       #0: default (video)
+    Outputs:
+       #0: default (video)
+scale_d3d11 AVOptions:
+   width             <string>     ..FV....... Output video width (default "iw")
+   height            <string>     ..FV....... Output video height (default "ih")
+   format            <pix_fmt>    ..FV....... Output video pixel format (default none)
+   matrix            <int>        ..FV....... Output YCbCr matrix (from 0 to 1) (default bt709)
+     bt601           0            ..FV....... BT.601 matrix
+     bt709           1            ..FV....... BT.709 matrix
+   range             <int>        ..FV....... Output YCbCr nominal range (from 0 to 1) (default full)
+     limited         0            ..FV....... Limited range (16-235)
+     full            1            ..FV....... Full range (0-255)
+
+
+Exiting with exit code 0

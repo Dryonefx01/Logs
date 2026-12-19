@@ -1,0 +1,3 @@
+ .. hwmap             V->V       Map hardware frames
+ .. scale_d3d11       V->V       Scale video using Direct3D11
+ .. ddagrab           |->V       Grab Windows Desktop images using Desktop Duplication API
